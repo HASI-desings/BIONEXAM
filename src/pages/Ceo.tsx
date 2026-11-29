@@ -2,7 +2,6 @@ import { useEffect, useRef } from 'react';
 import { Seo, Eyebrow, Button } from '../components/ui';
 import { StatRow } from '../components/sections';
 import { ScrubStatement } from '../components/sections';
-import { initials } from '../components/DragRail';
 import { useRise, gsap, prefersReducedMotion } from '../lib/motion';
 
 const TIMELINE = [
@@ -61,10 +60,15 @@ export default function Ceo() {
       {/* profile + quote */}
       <section className="section tight">
         <div className="container ceo-profile">
-          <div className="ceo-portrait">
-            <span className="ceo-portrait__mono" aria-hidden>
-              {initials('Mr. Muhammad Waseem')}
-            </span>
+          <div className="ceo-portrait ceo-portrait--photo">
+            <img
+              className="ceo-portrait__img"
+              src="/images/ceo.webp"
+              alt="Mr. Muhammad Waseem, Chief Executive Officer of BioNexam"
+              width={900}
+              height={1020}
+              loading="lazy"
+            />
             <div className="ceo-portrait__name">
               <strong>Mr. Muhammad Waseem</strong>
               <span>Chief Executive Officer</span>

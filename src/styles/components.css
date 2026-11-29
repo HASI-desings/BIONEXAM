@@ -1896,6 +1896,32 @@
   letter-spacing: 0.04em;
   opacity: 0.9;
 }
+.ceo-portrait--photo {
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+  justify-content: flex-end;
+}
+.ceo-portrait__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+.ceo-portrait--photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 45%, rgba(10, 36, 34, 0.85));
+  z-index: 1;
+}
+.ceo-portrait--photo .ceo-portrait__name {
+  position: relative;
+  z-index: 2;
+  padding: 34px;
+}
 .ceo-portrait__name strong {
   display: block;
   font-size: 22px;
