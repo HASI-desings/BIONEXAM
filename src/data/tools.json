@@ -1,0 +1,29 @@
+{
+  "tools": [
+    { "name": "NCBI BLAST", "category": "Sequence Analysis", "purpose": "Search sequence databases for similar regions", "url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi" },
+    { "name": "Ensembl", "category": "Genome Browsers", "purpose": "Genome browser and annotation across species", "url": "https://www.ensembl.org/" },
+    { "name": "UniProt", "category": "Databases", "purpose": "Protein sequence and functional information", "url": "https://www.uniprot.org/" },
+    { "name": "PDB", "category": "Structural Biology", "purpose": "3D structures of proteins and nucleic acids", "url": "https://www.rcsb.org/" },
+    { "name": "AlphaFold DB", "category": "Structural Biology", "purpose": "AI-predicted protein structures", "url": "https://alphafold.ebi.ac.uk/" },
+    { "name": "SWISS-MODEL", "category": "Structural Biology", "purpose": "Homology-based protein structure modelling", "url": "https://swissmodel.expasy.org/" },
+    { "name": "AutoDock Vina", "category": "Docking", "purpose": "Molecular docking and binding prediction", "url": "https://vina.scripps.edu/" },
+    { "name": "PyRx", "category": "Docking", "purpose": "Virtual screening front-end for docking", "url": "https://pyrx.sourceforge.io/" },
+    { "name": "SwissDock", "category": "Docking", "purpose": "Web-based small-molecule docking", "url": "http://www.swissdock.ch/" },
+    { "name": "GROMACS", "category": "Simulation", "purpose": "High-performance molecular dynamics", "url": "https://www.gromacs.org/" },
+    { "name": "AMBER", "category": "Simulation", "purpose": "Molecular dynamics simulation suite", "url": "https://ambermd.org/" },
+    { "name": "PyMOL", "category": "Visualization", "purpose": "Molecular visualization and rendering", "url": "https://pymol.org/" },
+    { "name": "UCSF ChimeraX", "category": "Visualization", "purpose": "Next-generation molecular visualization", "url": "https://www.cgl.ucsf.edu/chimerax/" },
+    { "name": "Galaxy", "category": "Workflows", "purpose": "Web-based bioinformatics workflow platform", "url": "https://usegalaxy.org/" },
+    { "name": "Bioconductor", "category": "Analysis", "purpose": "R packages for high-throughput genomics", "url": "https://www.bioconductor.org/" },
+    { "name": "Biopython", "category": "Programming", "purpose": "Python tools for computational biology", "url": "https://biopython.org/" },
+    { "name": "MEGA", "category": "Phylogenetics", "purpose": "Molecular evolutionary genetics analysis", "url": "https://www.megasoftware.net/" },
+    { "name": "iTOL", "category": "Phylogenetics", "purpose": "Interactive display of phylogenetic trees", "url": "https://itol.embl.de/" },
+    { "name": "KEGG", "category": "Pathways", "purpose": "Pathways, genomes and chemical information", "url": "https://www.genome.jp/kegg/" },
+    { "name": "InterProScan", "category": "Annotation", "purpose": "Protein domain and family annotation", "url": "https://www.ebi.ac.uk/interpro/" },
+    { "name": "Primer-BLAST", "category": "Molecular Biology", "purpose": "Design and verify PCR primers", "url": "https://www.ncbi.nlm.nih.gov/tools/primer-blast/" },
+    { "name": "CRISPOR", "category": "Gene Editing", "purpose": "Design and evaluate CRISPR guide RNAs", "url": "http://crispor.tefor.net/" },
+    { "name": "MEME Suite", "category": "Motif Analysis", "purpose": "Discover sequence motifs", "url": "https://meme-suite.org/" },
+    { "name": "STRING", "category": "Networks", "purpose": "Protein–protein interaction networks", "url": "https://string-db.org/" },
+    { "name": "Cytoscape", "category": "Networks", "purpose": "Visualize and analyze molecular networks", "url": "https://cytoscape.org/" }
+  ]
+}

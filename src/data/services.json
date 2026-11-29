@@ -1,0 +1,926 @@
+[
+  {
+    "slug": "drug-design-analysis",
+    "name": "Drug Design Analysis",
+    "group": "Structural & Drug Discovery",
+    "sub": "Computational Drug Discovery",
+    "description": "Computer-aided design of drug-like molecules",
+    "fromPKR": 30000,
+    "isQuote": false,
+    "turnaround": "5–7 days",
+    "includes": [
+      "Expert computational drug discovery handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Prepared structures and result files",
+      "Interaction/energy analysis with publication-ready images",
+      "A concise interpretation report"
+    ]
+  },
+  {
+    "slug": "vaccine-design-analysis",
+    "name": "Vaccine Design Analysis",
+    "group": "Structural & Drug Discovery",
+    "sub": "Immunoinformatics",
+    "description": "Epitope prediction and vaccine construct design",
+    "fromPKR": 20000,
+    "isQuote": false,
+    "turnaround": "4–6 days",
+    "includes": [
+      "Expert immunoinformatics handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Prepared structures and result files",
+      "Interaction/energy analysis with publication-ready images",
+      "A concise interpretation report"
+    ]
+  },
+  {
+    "slug": "molecular-docking-analysis",
+    "name": "Molecular Docking Analysis",
+    "group": "Structural & Drug Discovery",
+    "sub": "Structural Bioinformatics",
+    "description": "Predict binding affinity and interactions",
+    "fromPKR": 2000,
+    "isQuote": false,
+    "turnaround": "3 days",
+    "includes": [
+      "Expert structural bioinformatics handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Prepared structures and result files",
+      "Interaction/energy analysis with publication-ready images",
+      "A concise interpretation report"
+    ]
+  },
+  {
+    "slug": "md-simulation",
+    "name": "MD Simulation",
+    "group": "Simulation & Modeling",
+    "sub": "Computational Biophysics",
+    "description": "Molecular dynamics simulations for biomolecules",
+    "fromPKR": 4000,
+    "isQuote": false,
+    "turnaround": "5–10 days",
+    "includes": [
+      "Expert computational biophysics handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Simulation trajectories and analysis plots",
+      "Parameter and setup documentation",
+      "A summary report of key findings"
+    ]
+  },
+  {
+    "slug": "mutational-analysis",
+    "name": "Mutational Analysis",
+    "group": "Genomics & Sequencing",
+    "sub": "Variant Interpretation",
+    "description": "Structural and functional effect of mutations",
+    "fromPKR": 5000,
+    "isQuote": false,
+    "turnaround": "2–4 days",
+    "includes": [
+      "Expert variant interpretation handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Annotated result files (FASTA, GFF3, VCF as relevant)",
+      "A clear analysis report with figures",
+      "Methods section ready for your manuscript"
+    ]
+  },
+  {
+    "slug": "primer-design-and-validation",
+    "name": "Primer Design & Validation",
+    "group": "Genomics & Sequencing",
+    "sub": "Molecular Biology",
+    "description": "PCR primers optimized for accuracy and efficiency",
+    "fromPKR": 3000,
+    "isQuote": false,
+    "turnaround": "1 day",
+    "includes": [
+      "Expert molecular biology handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Annotated result files (FASTA, GFF3, VCF as relevant)",
+      "A clear analysis report with figures",
+      "Methods section ready for your manuscript"
+    ]
+  },
+  {
+    "slug": "matlab-services",
+    "name": "MATLAB Services",
+    "group": "Simulation & Modeling",
+    "sub": "Modeling & Computation",
+    "description": "Custom MATLAB scripts for modeling and analysis",
+    "fromPKR": 5000,
+    "isQuote": false,
+    "turnaround": "2–4 days",
+    "includes": [
+      "Expert modeling & computation handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Simulation trajectories and analysis plots",
+      "Parameter and setup documentation",
+      "A summary report of key findings"
+    ]
+  },
+  {
+    "slug": "drug-virtual-screening-and-repurposing",
+    "name": "Drug Virtual Screening & Repurposing",
+    "group": "Structural & Drug Discovery",
+    "sub": "Cheminformatics",
+    "description": "Screen large libraries for potential hits",
+    "fromPKR": 5000,
+    "isQuote": false,
+    "turnaround": "3–6 days",
+    "includes": [
+      "Expert cheminformatics handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Prepared structures and result files",
+      "Interaction/energy analysis with publication-ready images",
+      "A concise interpretation report"
+    ]
+  },
+  {
+    "slug": "whole-genome-annotation",
+    "name": "Whole Genome Annotation",
+    "group": "Genomics & Sequencing",
+    "sub": "Genomics",
+    "description": "Annotate prokaryotic or eukaryotic genomes",
+    "fromPKR": 5000,
+    "isQuote": false,
+    "turnaround": "4–6 days",
+    "includes": [
+      "Expert genomics handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Annotated result files (FASTA, GFF3, VCF as relevant)",
+      "A clear analysis report with figures",
+      "Methods section ready for your manuscript"
+    ]
+  },
+  {
+    "slug": "sequence-submission-16s-gene",
+    "name": "Sequence Submission (16S, Gene)",
+    "group": "Genomics & Sequencing",
+    "sub": "NCBI/ENA Submission",
+    "description": "Professional submission to global repositories",
+    "fromPKR": 2000,
+    "isQuote": false,
+    "turnaround": "1–2 days",
+    "includes": [
+      "Expert ncbi/ena submission handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Annotated result files (FASTA, GFF3, VCF as relevant)",
+      "A clear analysis report with figures",
+      "Methods section ready for your manuscript"
+    ]
+  },
+  {
+    "slug": "ngs-wgs-data-analysis",
+    "name": "NGS / WGS Data Analysis",
+    "group": "Genomics & Sequencing",
+    "sub": "Next-Generation Sequencing",
+    "description": "Comprehensive NGS and whole-genome analysis",
+    "fromPKR": 20000,
+    "isQuote": false,
+    "turnaround": "4–6 days",
+    "includes": [
+      "Expert next-generation sequencing handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Annotated result files (FASTA, GFF3, VCF as relevant)",
+      "A clear analysis report with figures",
+      "Methods section ready for your manuscript"
+    ]
+  },
+  {
+    "slug": "metagenomic-analysis",
+    "name": "Metagenomic Analysis",
+    "group": "Genomics & Sequencing",
+    "sub": "Microbial Profiling",
+    "description": "Taxonomic and functional profiling",
+    "fromPKR": 5000,
+    "isQuote": false,
+    "turnaround": "3–5 days",
+    "includes": [
+      "Expert microbial profiling handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Annotated result files (FASTA, GFF3, VCF as relevant)",
+      "A clear analysis report with figures",
+      "Methods section ready for your manuscript"
+    ]
+  },
+  {
+    "slug": "preparation-of-drug-conjugate",
+    "name": "Preparation of Drug Conjugate",
+    "group": "Structural & Drug Discovery",
+    "sub": "Cheminformatics",
+    "description": "Design and modeling of drug conjugates",
+    "fromPKR": 3000,
+    "isQuote": false,
+    "turnaround": "3–4 days",
+    "includes": [
+      "Expert cheminformatics handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Prepared structures and result files",
+      "Interaction/energy analysis with publication-ready images",
+      "A concise interpretation report"
+    ]
+  },
+  {
+    "slug": "density-functional-theory-dft",
+    "name": "Density Functional Theory (DFT)",
+    "group": "Simulation & Modeling",
+    "sub": "Quantum Chemistry",
+    "description": "Quantum mechanical modeling using DFT",
+    "fromPKR": 10000,
+    "isQuote": false,
+    "turnaround": "4–6 days",
+    "includes": [
+      "Expert quantum chemistry handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Simulation trajectories and analysis plots",
+      "Parameter and setup documentation",
+      "A summary report of key findings"
+    ]
+  },
+  {
+    "slug": "differential-gene-expression-analysis",
+    "name": "Differential Gene Expression Analysis",
+    "group": "Genomics & Sequencing",
+    "sub": "Transcriptomics",
+    "description": "Identify up/downregulated genes",
+    "fromPKR": 5000,
+    "isQuote": false,
+    "turnaround": "3–5 days",
+    "includes": [
+      "Expert transcriptomics handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Annotated result files (FASTA, GFF3, VCF as relevant)",
+      "A clear analysis report with figures",
+      "Methods section ready for your manuscript"
+    ]
+  },
+  {
+    "slug": "mirna-and-lncrna-prediction-and-analysis",
+    "name": "miRNA & lncRNA Prediction and Analysis",
+    "group": "Genomics & Sequencing",
+    "sub": "Noncoding RNA",
+    "description": "Predict noncoding RNAs and their roles",
+    "fromPKR": 5000,
+    "isQuote": false,
+    "turnaround": "4–6 days",
+    "includes": [
+      "Expert noncoding rna handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Annotated result files (FASTA, GFF3, VCF as relevant)",
+      "A clear analysis report with figures",
+      "Methods section ready for your manuscript"
+    ]
+  },
+  {
+    "slug": "protein-structure-prediction",
+    "name": "Protein Structure Prediction",
+    "group": "Structural & Drug Discovery",
+    "sub": "Structural Bioinformatics",
+    "description": "AlphaFold and homology modeling",
+    "fromPKR": 3000,
+    "isQuote": false,
+    "turnaround": "2–4 days",
+    "includes": [
+      "Expert structural bioinformatics handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Prepared structures and result files",
+      "Interaction/energy analysis with publication-ready images",
+      "A concise interpretation report"
+    ]
+  },
+  {
+    "slug": "secondary-metabolites-analysis",
+    "name": "Secondary Metabolites Analysis",
+    "group": "Structural & Drug Discovery",
+    "sub": "Natural Products",
+    "description": "Drug-like properties of secondary metabolites",
+    "fromPKR": 8000,
+    "isQuote": false,
+    "turnaround": "3–4 days",
+    "includes": [
+      "Expert natural products handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Prepared structures and result files",
+      "Interaction/energy analysis with publication-ready images",
+      "A concise interpretation report"
+    ]
+  },
+  {
+    "slug": "network-pharmacology",
+    "name": "Network Pharmacology",
+    "group": "Simulation & Modeling",
+    "sub": "Systems Biology",
+    "description": "Compound–target–disease networks",
+    "fromPKR": 5000,
+    "isQuote": false,
+    "turnaround": "3–4 days",
+    "includes": [
+      "Expert systems biology handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Simulation trajectories and analysis plots",
+      "Parameter and setup documentation",
+      "A summary report of key findings"
+    ]
+  },
+  {
+    "slug": "pan-genome-analysis",
+    "name": "PAN Genome Analysis",
+    "group": "Genomics & Sequencing",
+    "sub": "Comparative Genomics",
+    "description": "Pangenome of bacterial or fungal species",
+    "fromPKR": 8000,
+    "isQuote": false,
+    "turnaround": "4–7 days",
+    "includes": [
+      "Expert comparative genomics handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Annotated result files (FASTA, GFF3, VCF as relevant)",
+      "A clear analysis report with figures",
+      "Methods section ready for your manuscript"
+    ]
+  },
+  {
+    "slug": "molecular-dynamics-simulation-md",
+    "name": "Molecular Dynamics Simulation (MD)",
+    "group": "Simulation & Modeling",
+    "sub": "Atomistic Simulation",
+    "description": "All-atom MD with GROMACS or AMBER",
+    "fromPKR": 8000,
+    "isQuote": false,
+    "turnaround": "4–7 days",
+    "includes": [
+      "Expert atomistic simulation handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Simulation trajectories and analysis plots",
+      "Parameter and setup documentation",
+      "A summary report of key findings"
+    ]
+  },
+  {
+    "slug": "protein-docking",
+    "name": "Protein Docking",
+    "group": "Structural & Drug Discovery",
+    "sub": "Protein–Protein Interaction",
+    "description": "Predict how two proteins interact",
+    "fromPKR": 3000,
+    "isQuote": false,
+    "turnaround": "2–4 days",
+    "includes": [
+      "Expert protein–protein interaction handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Prepared structures and result files",
+      "Interaction/energy analysis with publication-ready images",
+      "A concise interpretation report"
+    ]
+  },
+  {
+    "slug": "protein-characterization",
+    "name": "Protein Characterization",
+    "group": "Structural & Drug Discovery",
+    "sub": "Physiochemical & Structural",
+    "description": "Full protein structure & property profile",
+    "fromPKR": 1000,
+    "isQuote": false,
+    "turnaround": "2–3 days",
+    "includes": [
+      "Expert physiochemical & structural handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Prepared structures and result files",
+      "Interaction/energy analysis with publication-ready images",
+      "A concise interpretation report"
+    ]
+  },
+  {
+    "slug": "reference-mining",
+    "name": "Reference Mining",
+    "group": "Academic & Writing",
+    "sub": "Academic Sourcing",
+    "description": "Collect and organize references",
+    "fromPKR": 3000,
+    "isQuote": false,
+    "turnaround": "1–2 days",
+    "includes": [
+      "Expert academic sourcing handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Edited / written document",
+      "Tracked changes and comments",
+      "A revision summary"
+    ]
+  },
+  {
+    "slug": "itol-tree-making",
+    "name": "iTOL Tree Making",
+    "group": "Genomics & Sequencing",
+    "sub": "Phylogenetic Visualization",
+    "description": "Publication-ready phylogenetic trees",
+    "fromPKR": 1000,
+    "isQuote": false,
+    "turnaround": "1–2 days",
+    "includes": [
+      "Expert phylogenetic visualization handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Annotated result files (FASTA, GFF3, VCF as relevant)",
+      "A clear analysis report with figures",
+      "Methods section ready for your manuscript"
+    ]
+  },
+  {
+    "slug": "artificial-neural-network-ann",
+    "name": "Artificial Neural Network (ANN)",
+    "group": "AI & Programming",
+    "sub": "Predictive Modeling",
+    "description": "Build and train ANN models",
+    "fromPKR": 10000,
+    "isQuote": false,
+    "turnaround": "3–5 days",
+    "includes": [
+      "Expert predictive modeling handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Working code / tool with documentation",
+      "Example data and usage instructions",
+      "A short walkthrough of the results"
+    ]
+  },
+  {
+    "slug": "dna-methylation-analysis",
+    "name": "DNA Methylation Analysis",
+    "group": "Genomics & Sequencing",
+    "sub": "Epigenetic Profiling",
+    "description": "Comprehensive methylation analysis",
+    "fromPKR": 5000,
+    "isQuote": false,
+    "turnaround": "3–5 days",
+    "includes": [
+      "Expert epigenetic profiling handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Annotated result files (FASTA, GFF3, VCF as relevant)",
+      "A clear analysis report with figures",
+      "Methods section ready for your manuscript"
+    ]
+  },
+  {
+    "slug": "proteomic-data-analysis",
+    "name": "Proteomic Data Analysis",
+    "group": "Genomics & Sequencing",
+    "sub": "Protein Profiling & Quantification",
+    "description": "Protein identification and quantification",
+    "fromPKR": 6000,
+    "isQuote": false,
+    "turnaround": "4–6 days",
+    "includes": [
+      "Expert protein profiling & quantification handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Annotated result files (FASTA, GFF3, VCF as relevant)",
+      "A clear analysis report with figures",
+      "Methods section ready for your manuscript"
+    ]
+  },
+  {
+    "slug": "cnn-dataset-simulation",
+    "name": "CNN Dataset Simulation",
+    "group": "AI & Programming",
+    "sub": "Artificial Data Generation",
+    "description": "Custom datasets for CNN training",
+    "fromPKR": 4000,
+    "isQuote": false,
+    "turnaround": "2–4 days",
+    "includes": [
+      "Expert artificial data generation handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Working code / tool with documentation",
+      "Example data and usage instructions",
+      "A short walkthrough of the results"
+    ]
+  },
+  {
+    "slug": "crispr-cas-design",
+    "name": "CRISPR-Cas Design",
+    "group": "Genomics & Sequencing",
+    "sub": "Gene Editing Solutions",
+    "description": "Guide RNAs and CRISPR strategies",
+    "fromPKR": 5000,
+    "isQuote": false,
+    "turnaround": "3–5 days",
+    "includes": [
+      "Expert gene editing solutions handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Annotated result files (FASTA, GFF3, VCF as relevant)",
+      "A clear analysis report with figures",
+      "Methods section ready for your manuscript"
+    ]
+  },
+  {
+    "slug": "research-tools-automation-scripts",
+    "name": "Research Tools (Automation Scripts)",
+    "group": "AI & Programming",
+    "sub": "Bioinformatics Automation",
+    "description": "Automated tools, pipelines, scripts",
+    "fromPKR": 10000,
+    "isQuote": false,
+    "turnaround": "3–6 days",
+    "includes": [
+      "Expert bioinformatics automation handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Working code / tool with documentation",
+      "Example data and usage instructions",
+      "A short walkthrough of the results"
+    ]
+  },
+  {
+    "slug": "python-tool-making",
+    "name": "Python Tool Making",
+    "group": "AI & Programming",
+    "sub": "Custom Software",
+    "description": "Custom Python data tools",
+    "fromPKR": 10000,
+    "isQuote": false,
+    "turnaround": "4–7 days",
+    "includes": [
+      "Expert custom software handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Working code / tool with documentation",
+      "Example data and usage instructions",
+      "A short walkthrough of the results"
+    ]
+  },
+  {
+    "slug": "custom-data-visualization",
+    "name": "Custom Data Visualization",
+    "group": "AI & Programming",
+    "sub": "Plots & Dashboards",
+    "description": "Professional scientific plots and dashboards",
+    "fromPKR": 2000,
+    "isQuote": false,
+    "turnaround": "2–4 days",
+    "includes": [
+      "Expert plots & dashboards handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Working code / tool with documentation",
+      "Example data and usage instructions",
+      "A short walkthrough of the results"
+    ]
+  },
+  {
+    "slug": "custom-gui-development",
+    "name": "Custom GUI Development",
+    "group": "AI & Programming",
+    "sub": "Python Desktop Apps",
+    "description": "Python graphical user interfaces",
+    "fromPKR": 10000,
+    "isQuote": false,
+    "turnaround": "4–6 days",
+    "includes": [
+      "Expert python desktop apps handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Working code / tool with documentation",
+      "Example data and usage instructions",
+      "A short walkthrough of the results"
+    ]
+  },
+  {
+    "slug": "thesis-and-research-paper-proofreading",
+    "name": "Thesis & Research Paper Proofreading",
+    "group": "Academic & Writing",
+    "sub": "Academic Editing",
+    "description": "Professional proofreading",
+    "fromPKR": 15000,
+    "isQuote": false,
+    "turnaround": "2–4 days",
+    "includes": [
+      "Expert academic editing handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Edited / written document",
+      "Tracked changes and comments",
+      "A revision summary"
+    ]
+  },
+  {
+    "slug": "research-proposal-writing",
+    "name": "Research Proposal Writing",
+    "group": "Academic & Writing",
+    "sub": "Proposal Development",
+    "description": "Complete research proposals",
+    "fromPKR": null,
+    "isQuote": true,
+    "turnaround": "3–5 days",
+    "includes": [
+      "Expert proposal development handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Edited / written document",
+      "Tracked changes and comments",
+      "A revision summary"
+    ]
+  },
+  {
+    "slug": "synopsis-writing",
+    "name": "Synopsis Writing",
+    "group": "Academic & Writing",
+    "sub": "Academic Synopsis",
+    "description": "Concise, structured synopses",
+    "fromPKR": 2000,
+    "isQuote": false,
+    "turnaround": "2–3 days",
+    "includes": [
+      "Expert academic synopsis handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Edited / written document",
+      "Tracked changes and comments",
+      "A revision summary"
+    ]
+  },
+  {
+    "slug": "powerpoint-presentation-design",
+    "name": "PowerPoint Presentation Design",
+    "group": "Design & Media",
+    "sub": "Academic & Professional Slides",
+    "description": "Academic and professional decks",
+    "fromPKR": 3000,
+    "isQuote": false,
+    "turnaround": "1–2 days",
+    "includes": [
+      "Expert academic & professional slides handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Final design files in your chosen format",
+      "Editable source files",
+      "One round of revisions"
+    ]
+  },
+  {
+    "slug": "graphic-design",
+    "name": "Graphic Design",
+    "group": "Design & Media",
+    "sub": "Visual Content",
+    "description": "Academic and commercial graphics",
+    "fromPKR": 3000,
+    "isQuote": false,
+    "turnaround": "2–4 days",
+    "includes": [
+      "Expert visual content handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Final design files in your chosen format",
+      "Editable source files",
+      "One round of revisions"
+    ]
+  },
+  {
+    "slug": "video-editing",
+    "name": "Video Editing",
+    "group": "Design & Media",
+    "sub": "Academic & Commercial",
+    "description": "Academic videos, explainers, ads",
+    "fromPKR": 5000,
+    "isQuote": false,
+    "turnaround": "2–4 days",
+    "includes": [
+      "Expert academic & commercial handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Final design files in your chosen format",
+      "Editable source files",
+      "One round of revisions"
+    ]
+  },
+  {
+    "slug": "web-development-and-hosting",
+    "name": "Web Development & Hosting",
+    "group": "AI & Programming",
+    "sub": "Full Web Solutions",
+    "description": "Responsive static/dynamic sites, hosting, deployment",
+    "fromPKR": 10000,
+    "isQuote": false,
+    "turnaround": "5–10 days",
+    "includes": [
+      "Expert full web solutions handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Working code / tool with documentation",
+      "Example data and usage instructions",
+      "A short walkthrough of the results"
+    ]
+  },
+  {
+    "slug": "scholarship-consultancy",
+    "name": "Scholarship Consultancy",
+    "group": "Career",
+    "sub": "Study Abroad Guidance",
+    "description": "International scholarship applications",
+    "fromPKR": 10000,
+    "isQuote": false,
+    "turnaround": "3–6 days",
+    "includes": [
+      "Expert study abroad guidance handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Tailored, professionally written document",
+      "Guidance notes",
+      "One revision round"
+    ]
+  },
+  {
+    "slug": "cv-and-resume-writing",
+    "name": "CV & Resume Writing",
+    "group": "Career",
+    "sub": "Professional Resume Services",
+    "description": "Clean professional CVs",
+    "fromPKR": 2000,
+    "isQuote": false,
+    "turnaround": "1–2 days",
+    "includes": [
+      "Expert professional resume services handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Tailored, professionally written document",
+      "Guidance notes",
+      "One revision round"
+    ]
+  },
+  {
+    "slug": "poster-preparation",
+    "name": "Poster Preparation",
+    "group": "Design & Media",
+    "sub": "Academic Poster Design",
+    "description": "Conference-quality posters",
+    "fromPKR": 3000,
+    "isQuote": false,
+    "turnaround": "1–2 days",
+    "includes": [
+      "Expert academic poster design handled by our research team",
+      "Confidential handling with NDA available on request",
+      "Direct communication throughout the project",
+      "Quality-reviewed output before delivery"
+    ],
+    "deliverables": [
+      "Final design files in your chosen format",
+      "Editable source files",
+      "One round of revisions"
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+const slug = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/\(([^)]*)\)/g, ' $1 ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+// name | group | sub | description | fromPKR (null=quote) | turnaround
+const rows = [
+  ['Drug Design Analysis', 'Structural & Drug Discovery', 'Computational Drug Discovery', 'Computer-aided design of drug-like molecules', 30000, '5–7 days'],
+  ['Vaccine Design Analysis', 'Structural & Drug Discovery', 'Immunoinformatics', 'Epitope prediction and vaccine construct design', 20000, '4–6 days'],
+  ['Molecular Docking Analysis', 'Structural & Drug Discovery', 'Structural Bioinformatics', 'Predict binding affinity and interactions', 2000, '3 days'],
+  ['MD Simulation', 'Simulation & Modeling', 'Computational Biophysics', 'Molecular dynamics simulations for biomolecules', 4000, '5–10 days'],
+  ['Mutational Analysis', 'Genomics & Sequencing', 'Variant Interpretation', 'Structural and functional effect of mutations', 5000, '2–4 days'],
+  ['Primer Design & Validation', 'Genomics & Sequencing', 'Molecular Biology', 'PCR primers optimized for accuracy and efficiency', 3000, '1 day'],
+  ['MATLAB Services', 'Simulation & Modeling', 'Modeling & Computation', 'Custom MATLAB scripts for modeling and analysis', 5000, '2–4 days'],
+  ['Drug Virtual Screening & Repurposing', 'Structural & Drug Discovery', 'Cheminformatics', 'Screen large libraries for potential hits', 5000, '3–6 days'],
+  ['Whole Genome Annotation', 'Genomics & Sequencing', 'Genomics', 'Annotate prokaryotic or eukaryotic genomes', 5000, '4–6 days'],
+  ['Sequence Submission (16S, Gene)', 'Genomics & Sequencing', 'NCBI/ENA Submission', 'Professional submission to global repositories', 2000, '1–2 days'],
+  ['NGS / WGS Data Analysis', 'Genomics & Sequencing', 'Next-Generation Sequencing', 'Comprehensive NGS and whole-genome analysis', 20000, '4–6 days'],
+  ['Metagenomic Analysis', 'Genomics & Sequencing', 'Microbial Profiling', 'Taxonomic and functional profiling', 5000, '3–5 days'],
+  ['Preparation of Drug Conjugate', 'Structural & Drug Discovery', 'Cheminformatics', 'Design and modeling of drug conjugates', 3000, '3–4 days'],
+  ['Density Functional Theory (DFT)', 'Simulation & Modeling', 'Quantum Chemistry', 'Quantum mechanical modeling using DFT', 10000, '4–6 days'],
+  ['Differential Gene Expression Analysis', 'Genomics & Sequencing', 'Transcriptomics', 'Identify up/downregulated genes', 5000, '3–5 days'],
+  ['miRNA & lncRNA Prediction and Analysis', 'Genomics & Sequencing', 'Noncoding RNA', 'Predict noncoding RNAs and their roles', 5000, '4–6 days'],
+  ['Protein Structure Prediction', 'Structural & Drug Discovery', 'Structural Bioinformatics', 'AlphaFold and homology modeling', 3000, '2–4 days'],
+  ['Secondary Metabolites Analysis', 'Structural & Drug Discovery', 'Natural Products', 'Drug-like properties of secondary metabolites', 8000, '3–4 days'],
+  ['Network Pharmacology', 'Simulation & Modeling', 'Systems Biology', 'Compound–target–disease networks', 5000, '3–4 days'],
+  ['PAN Genome Analysis', 'Genomics & Sequencing', 'Comparative Genomics', 'Pangenome of bacterial or fungal species', 8000, '4–7 days'],
+  ['Molecular Dynamics Simulation (MD)', 'Simulation & Modeling', 'Atomistic Simulation', 'All-atom MD with GROMACS or AMBER', 8000, '4–7 days'],
+  ['Protein Docking', 'Structural & Drug Discovery', 'Protein–Protein Interaction', 'Predict how two proteins interact', 3000, '2–4 days'],
+  ['Protein Characterization', 'Structural & Drug Discovery', 'Physiochemical & Structural', 'Full protein structure & property profile', 1000, '2–3 days'],
+  ['Reference Mining', 'Academic & Writing', 'Academic Sourcing', 'Collect and organize references', 3000, '1–2 days'],
+  ['iTOL Tree Making', 'Genomics & Sequencing', 'Phylogenetic Visualization', 'Publication-ready phylogenetic trees', 1000, '1–2 days'],
+  ['Artificial Neural Network (ANN)', 'AI & Programming', 'Predictive Modeling', 'Build and train ANN models', 10000, '3–5 days'],
+  ['DNA Methylation Analysis', 'Genomics & Sequencing', 'Epigenetic Profiling', 'Comprehensive methylation analysis', 5000, '3–5 days'],
+  ['Proteomic Data Analysis', 'Genomics & Sequencing', 'Protein Profiling & Quantification', 'Protein identification and quantification', 6000, '4–6 days'],
+  ['CNN Dataset Simulation', 'AI & Programming', 'Artificial Data Generation', 'Custom datasets for CNN training', 4000, '2–4 days'],
+  ['CRISPR-Cas Design', 'Genomics & Sequencing', 'Gene Editing Solutions', 'Guide RNAs and CRISPR strategies', 5000, '3–5 days'],
+  ['Research Tools (Automation Scripts)', 'AI & Programming', 'Bioinformatics Automation', 'Automated tools, pipelines, scripts', 10000, '3–6 days'],
+  ['Python Tool Making', 'AI & Programming', 'Custom Software', 'Custom Python data tools', 10000, '4–7 days'],
+  ['Custom Data Visualization', 'AI & Programming', 'Plots & Dashboards', 'Professional scientific plots and dashboards', 2000, '2–4 days'],
+  ['Custom GUI Development', 'AI & Programming', 'Python Desktop Apps', 'Python graphical user interfaces', 10000, '4–6 days'],
+  ['Thesis & Research Paper Proofreading', 'Academic & Writing', 'Academic Editing', 'Professional proofreading', 15000, '2–4 days'],
+  ['Research Proposal Writing', 'Academic & Writing', 'Proposal Development', 'Complete research proposals', null, '3–5 days'],
+  ['Synopsis Writing', 'Academic & Writing', 'Academic Synopsis', 'Concise, structured synopses', 2000, '2–3 days'],
+  ['PowerPoint Presentation Design', 'Design & Media', 'Academic & Professional Slides', 'Academic and professional decks', 3000, '1–2 days'],
+  ['Graphic Design', 'Design & Media', 'Visual Content', 'Academic and commercial graphics', 3000, '2–4 days'],
+  ['Video Editing', 'Design & Media', 'Academic & Commercial', 'Academic videos, explainers, ads', 5000, '2–4 days'],
+  ['Web Development & Hosting', 'AI & Programming', 'Full Web Solutions', 'Responsive static/dynamic sites, hosting, deployment', 10000, '5–10 days'],
+  ['Scholarship Consultancy', 'Career', 'Study Abroad Guidance', 'International scholarship applications', 10000, '3–6 days'],
+  ['CV & Resume Writing', 'Career', 'Professional Resume Services', 'Clean professional CVs', 2000, '1–2 days'],
+  ['Poster Preparation', 'Design & Media', 'Academic Poster Design', 'Conference-quality posters', 3000, '1–2 days'],
+];
+
+const DELIVERABLES = {
+  'Genomics & Sequencing': ['Annotated result files (FASTA, GFF3, VCF as relevant)', 'A clear analysis report with figures', 'Methods section ready for your manuscript'],
+  'Structural & Drug Discovery': ['Prepared structures and result files', 'Interaction/energy analysis with publication-ready images', 'A concise interpretation report'],
+  'Simulation & Modeling': ['Simulation trajectories and analysis plots', 'Parameter and setup documentation', 'A summary report of key findings'],
+  'AI & Programming': ['Working code / tool with documentation', 'Example data and usage instructions', 'A short walkthrough of the results'],
+  'Academic & Writing': ['Edited / written document', 'Tracked changes and comments', 'A revision summary'],
+  'Design & Media': ['Final design files in your chosen format', 'Editable source files', 'One round of revisions'],
+  Career: ['Tailored, professionally written document', 'Guidance notes', 'One revision round'],
+};
+
+const out = rows.map(([name, group, sub, description, fromPKR, turnaround]) => ({
+  slug: slug(name),
+  name,
+  group,
+  sub,
+  description,
+  fromPKR,
+  isQuote: fromPKR === null,
+  turnaround,
+  includes: [
+    `Expert ${sub.toLowerCase()} handled by our research team`,
+    'Confidential handling with NDA available on request',
+    'Direct communication throughout the project',
+    'Quality-reviewed output before delivery',
+  ],
+  deliverables: DELIVERABLES[group] || DELIVERABLES['Academic & Writing'],
+}));
+
+require('fs').writeFileSync(__dirname + '/services.json', JSON.stringify(out, null, 2));
+console.log('services:', out.length, '| groups:', [...new Set(out.map((s) => s.group))].length);

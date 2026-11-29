@@ -1,0 +1,18 @@
+{
+  "leadership": [
+    { "name": "Dr. Haleema Sadia", "role": "Managerial Director", "blurb": "Manages operations and organizational growth" },
+    { "name": "Mr. Muhammad Waseem", "role": "Chief Executive Officer", "blurb": "Oversees company vision and leadership" },
+    { "name": "Mr. Nouman Ali", "role": "Chief Technical Officer", "blurb": "Leads technical innovation — 18 international publications, H-index 7, 200+ citations" },
+    { "name": "Ms. Urooj Rasheed", "role": "Chief Marketing Officer", "blurb": "Drives branding and market strategy" },
+    { "name": "Ms. Maida Salah ud Din", "role": "Chief Finance Officer", "blurb": "Financial planning and stability" },
+    { "name": "Ms. Zainab Batool", "role": "Strategic Advisor", "blurb": "Guides strategy and long-term decisions" },
+    { "name": "Prof. Dr. Muhammad Naveed", "role": "Executive Advisor", "blurb": "Strategic guidance and research insight" },
+    { "name": "Prof. Dr. Tariq Aziz", "role": "Technical Advisor", "blurb": "Strategic guidance and academic insight" }
+  ],
+  "experts": [
+    { "name": "Ms. Syeda Izma Makhdoom", "role": "Bioinformatics Researcher", "blurb": "Sequence analysis and research support" },
+    { "name": "Ms. Urooj Ali", "role": "Bioinformatics Researcher", "blurb": "Data analysis and training delivery" },
+    { "name": "Ms. Nimra Hanif", "role": "Lead Bioinformatics Researcher", "blurb": "Genome annotation and comparative genomics" },
+    { "name": "Mr. Muhammad Asim", "role": "Bioinformatics Researcher", "blurb": "Computational pipelines and tooling" }
+  ]
+}

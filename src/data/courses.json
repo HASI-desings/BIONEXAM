@@ -1,0 +1,2871 @@
+[
+  {
+    "slug": "genome-annotation",
+    "title": "Genome Annotation",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 780,
+    "rating": 4.9,
+    "pricePKR": 10020,
+    "isNew": false,
+    "tags": [
+      "Certification",
+      "Hands-on"
+    ],
+    "description": "A focused, hands-on Genome Annotation training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Sequencing & Formats",
+        [
+          "FASTQ and FASTA formats",
+          "Sequencing platforms (Illumina, Nanopore, PacBio)",
+          "Data preprocessing and quality control"
+        ]
+      ],
+      [
+        "Week 2",
+        "Genome Assembly",
+        [
+          "Assembly strategies (de novo vs reference-guided)",
+          "Contigs and scaffolds",
+          "Assembly quality metrics (N50, BUSCO)"
+        ]
+      ],
+      [
+        "Week 2",
+        "Annotation",
+        [
+          "Structural annotation",
+          "Gene prediction (Prodigal, AUGUSTUS)",
+          "Functional annotation"
+        ]
+      ],
+      [
+        "Week 2",
+        "Advanced Analysis",
+        [
+          "BLAST and InterProScan",
+          "KEGG pathway mapping",
+          "Variant calling",
+          "GFF3 and VCF formats"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Perform genome assembly from raw reads",
+      "Carry out structural and functional annotation",
+      "Work confidently with GFF3, VCF and related formats",
+      "Analyze variants and pan-genomes"
+    ],
+    "prerequisites": [
+      "Bioinformatics fundamentals",
+      "Command-line basics"
+    ],
+    "instructor": {
+      "name": "Ms. Nimra Hanif",
+      "role": "Lead Bioinformatics Researcher",
+      "bio": "Specialises in genome annotation and comparative genomics, with 4–5 years of research experience."
+    }
+  },
+  {
+    "slug": "transcriptomics-and-expression-analysis",
+    "title": "Transcriptomics & Expression Analysis",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 3,
+    "durationLabel": "3 weeks",
+    "students": 520,
+    "rating": 4.8,
+    "pricePKR": 10000,
+    "isNew": false,
+    "tags": [
+      "Live Sessions",
+      "Project-based"
+    ],
+    "description": "A focused, hands-on Transcriptomics & Expression Analysis training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Experimental design & QC",
+        [
+          "Replicates and batch effects",
+          "FastQC and MultiQC reports",
+          "Adapter trimming with fastp"
+        ]
+      ],
+      [
+        "Week 2",
+        "Alignment & quantification",
+        [
+          "HISAT2 and STAR alignment",
+          "Salmon transcript quantification",
+          "Building count matrices with featureCounts"
+        ]
+      ],
+      [
+        "Week 3",
+        "Differential expression",
+        [
+          "DESeq2 and edgeR in R",
+          "Normalisation and dispersion estimation",
+          "Volcano and MA plots"
+        ]
+      ],
+      [
+        "Week 3",
+        "Functional interpretation",
+        [
+          "GO and KEGG enrichment",
+          "Gene-set enrichment analysis (GSEA)",
+          "Heatmaps and clustering"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in experimental design & qc",
+      "Gain practical skill in alignment & quantification",
+      "Gain practical skill in differential expression",
+      "Gain practical skill in functional interpretation"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "drug-designing-and-molecular-docking",
+    "title": "Drug Designing & Molecular Docking",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 610,
+    "rating": 4.7,
+    "pricePKR": 5000,
+    "isNew": false,
+    "tags": [
+      "Case Study",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Drug Designing & Molecular Docking training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Preparation",
+        [
+          "Protein structure retrieval and cleanup",
+          "Active-site detection",
+          "Ligand library preparation"
+        ]
+      ],
+      [
+        "Week 2",
+        "Docking & screening",
+        [
+          "AutoDock Vina, PyRx and SwissDock",
+          "Scoring functions and binding affinity",
+          "High-throughput virtual screening"
+        ]
+      ],
+      [
+        "Week 2",
+        "Interpretation",
+        [
+          "Pose and interaction analysis",
+          "Visualising complexes",
+          "Shortlisting candidate hits"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in preparation",
+      "Gain practical skill in docking & screening",
+      "Gain practical skill in interpretation"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "nanoinformatics",
+    "title": "Nanoinformatics",
+    "level": "Intermediate",
+    "track": "Core Courses",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 430,
+    "rating": 4.6,
+    "pricePKR": 5000,
+    "isNew": false,
+    "tags": [
+      "Certification",
+      "Industry Tools"
+    ],
+    "description": "A focused, hands-on Nanoinformatics training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Foundations",
+        [
+          "Nanomaterial databases and ontologies",
+          "Descriptors for nanoparticles",
+          "Data curation"
+        ]
+      ],
+      [
+        "Week 2",
+        "Modelling",
+        [
+          "Nano-QSAR modelling",
+          "Nanoparticle–biomolecule docking",
+          "Toxicity and safety prediction"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in foundations",
+      "Gain practical skill in modelling"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "vaccine-designing-immunoinformatics",
+    "title": "Vaccine Designing (Immunoinformatics)",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 570,
+    "rating": 4.8,
+    "pricePKR": 5000,
+    "isNew": false,
+    "tags": [
+      "Project-based",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Vaccine Designing (Immunoinformatics) training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Antigen & epitope discovery",
+        [
+          "Target antigen selection",
+          "B-cell epitope prediction",
+          "MHC-I and MHC-II T-cell epitope prediction"
+        ]
+      ],
+      [
+        "Week 2",
+        "Construct design",
+        [
+          "Epitope screening (antigenicity, allergenicity, toxicity)",
+          "Linkers and adjuvants",
+          "Multi-epitope construct assembly"
+        ]
+      ],
+      [
+        "Week 2",
+        "Validation",
+        [
+          "Structure modelling of the construct",
+          "Molecular docking with immune receptors (TLR)",
+          "In-silico immune simulation"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in antigen & epitope discovery",
+      "Gain practical skill in construct design",
+      "Gain practical skill in validation"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "artificial-neural-networks-in-bioinformatics",
+    "title": "Artificial Neural Networks in Bioinformatics",
+    "level": "Intermediate",
+    "track": "Core Courses",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 390,
+    "rating": 4.7,
+    "pricePKR": 8000,
+    "isNew": false,
+    "tags": [
+      "Hands-on Projects",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Artificial Neural Networks in Bioinformatics training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Machine learning basics",
+        [
+          "Features, labels and splits",
+          "Overfitting and cross-validation",
+          "Evaluation metrics"
+        ]
+      ],
+      [
+        "Week 2",
+        "Building ANNs",
+        [
+          "Perceptrons and activation functions",
+          "Backpropagation and gradient descent",
+          "Implementing an ANN in Python"
+        ]
+      ],
+      [
+        "Week 2",
+        "Bioinformatics application",
+        [
+          "Preparing a biological dataset",
+          "Training and tuning the model",
+          "Reporting results"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in machine learning basics",
+      "Gain practical skill in building anns",
+      "Gain practical skill in bioinformatics application"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "convolutional-neural-networks-in-bioinformatics",
+    "title": "Convolutional Neural Networks in Bioinformatics",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 420,
+    "rating": 4.8,
+    "pricePKR": 8000,
+    "isNew": false,
+    "tags": [
+      "Live Mentorship",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Convolutional Neural Networks in Bioinformatics training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Deep learning foundations",
+        [
+          "Tensors and the training loop",
+          "Loss functions and optimisers",
+          "Working in PyTorch / TensorFlow"
+        ]
+      ],
+      [
+        "Week 2",
+        "CNN architecture",
+        [
+          "Convolution, pooling and feature maps",
+          "Encoding biological sequences and images",
+          "Regularisation and dropout"
+        ]
+      ],
+      [
+        "Week 2",
+        "Applied project",
+        [
+          "Building a CNN classifier for biological data",
+          "Training, validation and metrics",
+          "Interpreting model predictions"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in deep learning foundations",
+      "Gain practical skill in cnn architecture",
+      "Gain practical skill in applied project"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "mathematical-modeling-in-bioinformatics",
+    "title": "Mathematical Modeling in Bioinformatics",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 350,
+    "rating": 4.6,
+    "pricePKR": 10000,
+    "isNew": false,
+    "tags": [
+      "Hands-on Tools",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Mathematical Modeling in Bioinformatics training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Modelling foundations",
+        [
+          "Differential equations in biology",
+          "Deterministic vs stochastic models",
+          "Parameter estimation"
+        ]
+      ],
+      [
+        "Week 2",
+        "Applied modelling",
+        [
+          "Population and kinetic models",
+          "Simulation in MATLAB / Python",
+          "Model fitting and validation"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in modelling foundations",
+      "Gain practical skill in applied modelling"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "wgs-data-analysis",
+    "title": "WGS Data Analysis",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 300,
+    "rating": 4.8,
+    "pricePKR": 10000,
+    "isNew": false,
+    "tags": [
+      "Hands-on",
+      "Certification"
+    ],
+    "description": "A focused, hands-on WGS Data Analysis training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Reads & QC",
+        [
+          "Sequencing data formats",
+          "Quality control and trimming",
+          "Read alignment (BWA, Bowtie2)"
+        ]
+      ],
+      [
+        "Week 2",
+        "Variant analysis",
+        [
+          "Variant calling (GATK, bcftools)",
+          "Filtering and annotation",
+          "Interpreting SNPs and indels"
+        ]
+      ],
+      [
+        "Week 2",
+        "Reporting",
+        [
+          "Working with VCF files",
+          "Visualising variants (IGV)",
+          "Summarising findings"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in reads & qc",
+      "Gain practical skill in variant analysis",
+      "Gain practical skill in reporting"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "mutational-analysis",
+    "title": "Mutational Analysis",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 8,
+    "durationLabel": "8 weeks",
+    "students": 270,
+    "rating": 4.7,
+    "pricePKR": 2000,
+    "isNew": false,
+    "tags": [
+      "Case Study",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Mutational Analysis training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Reads & QC",
+        [
+          "Sequencing data formats",
+          "Quality control and trimming",
+          "Read alignment (BWA, Bowtie2)"
+        ]
+      ],
+      [
+        "Week 2",
+        "Variant analysis",
+        [
+          "Variant calling (GATK, bcftools)",
+          "Filtering and annotation",
+          "Interpreting SNPs and indels"
+        ]
+      ],
+      [
+        "Week 3",
+        "Reporting",
+        [
+          "Working with VCF files",
+          "Visualising variants (IGV)",
+          "Summarising findings"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in reads & qc",
+      "Gain practical skill in variant analysis",
+      "Gain practical skill in reporting"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "ngs-data-analysis",
+    "title": "NGS Data Analysis",
+    "level": "Intermediate",
+    "track": "Core Courses",
+    "weeks": 3,
+    "durationLabel": "3 weeks",
+    "students": 420,
+    "rating": 4.7,
+    "pricePKR": 75000,
+    "isNew": false,
+    "tags": [
+      "Hands-on",
+      "Certification"
+    ],
+    "description": "A focused, hands-on NGS Data Analysis training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Reads & QC",
+        [
+          "Sequencing data formats",
+          "Quality control and trimming",
+          "Read alignment (BWA, Bowtie2)"
+        ]
+      ],
+      [
+        "Week 2",
+        "Variant analysis",
+        [
+          "Variant calling (GATK, bcftools)",
+          "Filtering and annotation",
+          "Interpreting SNPs and indels"
+        ]
+      ],
+      [
+        "Week 3",
+        "Reporting",
+        [
+          "Working with VCF files",
+          "Visualising variants (IGV)",
+          "Summarising findings"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in reads & qc",
+      "Gain practical skill in variant analysis",
+      "Gain practical skill in reporting"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "rna-sequencing",
+    "title": "RNA Sequencing",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 380,
+    "rating": 4.8,
+    "pricePKR": 10000,
+    "isNew": false,
+    "tags": [
+      "Project-based",
+      "Certification"
+    ],
+    "description": "A focused, hands-on RNA Sequencing training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Experimental design & QC",
+        [
+          "Replicates and batch effects",
+          "FastQC and MultiQC reports",
+          "Adapter trimming with fastp"
+        ]
+      ],
+      [
+        "Week 2",
+        "Alignment & quantification",
+        [
+          "HISAT2 and STAR alignment",
+          "Salmon transcript quantification",
+          "Building count matrices with featureCounts"
+        ]
+      ],
+      [
+        "Week 2",
+        "Differential expression",
+        [
+          "DESeq2 and edgeR in R",
+          "Normalisation and dispersion estimation",
+          "Volcano and MA plots"
+        ]
+      ],
+      [
+        "Week 2",
+        "Functional interpretation",
+        [
+          "GO and KEGG enrichment",
+          "Gene-set enrichment analysis (GSEA)",
+          "Heatmaps and clustering"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in experimental design & qc",
+      "Gain practical skill in alignment & quantification",
+      "Gain practical skill in differential expression",
+      "Gain practical skill in functional interpretation"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "molecular-dynamics-simulation-gromacs-and-amber",
+    "title": "Molecular Dynamics Simulation (GROMACS & AMBER)",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 1,
+    "durationLabel": "1 week",
+    "students": 340,
+    "rating": 4.8,
+    "pricePKR": 2000,
+    "isNew": false,
+    "tags": [
+      "Hands-on",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Molecular Dynamics Simulation (GROMACS & AMBER) training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Module",
+        "System preparation",
+        [
+          "Protein and ligand topology",
+          "Force fields (AMBER, CHARMM)",
+          "Solvation and ion placement"
+        ]
+      ],
+      [
+        "Module",
+        "Running simulations",
+        [
+          "Energy minimisation",
+          "Equilibration (NVT, NPT)",
+          "Production MD runs"
+        ]
+      ],
+      [
+        "Module",
+        "Trajectory analysis",
+        [
+          "RMSD, RMSF and radius of gyration",
+          "Hydrogen bonds and interactions",
+          "Visualisation in VMD / PyMOL"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in system preparation",
+      "Gain practical skill in running simulations",
+      "Gain practical skill in trajectory analysis"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "primer-designing",
+    "title": "Primer Designing",
+    "level": "Beginner",
+    "track": "Core Courses",
+    "weeks": 1,
+    "durationLabel": "1 week",
+    "students": 510,
+    "rating": 4.7,
+    "pricePKR": 2000,
+    "isNew": false,
+    "tags": [
+      "Hands-on",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Primer Designing training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Module",
+        "Primer design",
+        [
+          "PCR principles and primer rules",
+          "Tm, GC content and specificity",
+          "Primer-BLAST and Primer3"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in primer design"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "molecular-pipeline-building",
+    "title": "Molecular Pipeline Building",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 4,
+    "durationLabel": "4 weeks",
+    "students": 260,
+    "rating": 4.8,
+    "pricePKR": 10000,
+    "isNew": false,
+    "tags": [
+      "Automation",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Molecular Pipeline Building training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Workflow engineering",
+        [
+          "Reproducible pipelines",
+          "Bash, Snakemake and Nextflow",
+          "Managing environments with Conda"
+        ]
+      ],
+      [
+        "Week 2",
+        "Automation",
+        [
+          "Chaining bioinformatics tools",
+          "Parameterising and testing pipelines",
+          "Scaling and documentation"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in workflow engineering",
+      "Gain practical skill in automation"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "in-silico-crispr-cas-design",
+    "title": "In-silico CRISPR-Cas Design",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 310,
+    "rating": 4.8,
+    "pricePKR": 5000,
+    "isNew": false,
+    "tags": [
+      "Hands-on",
+      "Certification"
+    ],
+    "description": "A focused, hands-on In-silico CRISPR-Cas Design training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "CRISPR foundations",
+        [
+          "Cas systems and PAM requirements",
+          "Guide RNA design principles",
+          "Target site selection"
+        ]
+      ],
+      [
+        "Week 2",
+        "In-silico design",
+        [
+          "Designing gRNAs with CRISPOR / CHOPCHOP",
+          "Off-target prediction and scoring",
+          "Validation strategies"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in crispr foundations",
+      "Gain practical skill in in-silico design"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "secondary-metabolite-production",
+    "title": "Secondary Metabolite Production",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 200,
+    "rating": 4.6,
+    "pricePKR": 10000,
+    "isNew": false,
+    "tags": [
+      "Project-based",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Secondary Metabolite Production training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Biosynthesis",
+        [
+          "Secondary metabolite classes",
+          "Biosynthetic gene clusters",
+          "antiSMASH analysis"
+        ]
+      ],
+      [
+        "Week 2",
+        "Drug potential",
+        [
+          "Structure retrieval and modelling",
+          "Drug-likeness of metabolites",
+          "Docking against targets"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in biosynthesis",
+      "Gain practical skill in drug potential"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "in-silico-antibody-design-and-humanization",
+    "title": "In-silico Antibody Design & Humanization",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 12,
+    "durationLabel": "12 weeks",
+    "students": 240,
+    "rating": 4.9,
+    "pricePKR": 195720,
+    "isNew": false,
+    "tags": [
+      "Hands-on Project",
+      "Certification"
+    ],
+    "description": "A focused, hands-on In-silico Antibody Design & Humanization training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Antibody structure",
+        [
+          "Variable and constant domains",
+          "CDR loops and numbering schemes",
+          "Retrieving antibody structures"
+        ]
+      ],
+      [
+        "Week 2",
+        "Modelling & engineering",
+        [
+          "Homology modelling of antibodies",
+          "Antigen–antibody docking",
+          "Affinity maturation in silico"
+        ]
+      ],
+      [
+        "Week 3",
+        "Humanization",
+        [
+          "CDR grafting",
+          "Framework selection and back-mutations",
+          "Immunogenicity assessment"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in antibody structure",
+      "Gain practical skill in modelling & engineering",
+      "Gain practical skill in humanization"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "dft-and-quantum-chemistry-for-bioinformatics",
+    "title": "DFT & Quantum Chemistry for Bioinformatics",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 10,
+    "durationLabel": "10 weeks",
+    "students": 180,
+    "rating": 4.7,
+    "pricePKR": 5000,
+    "isNew": false,
+    "tags": [
+      "Computational Practice",
+      "Certification"
+    ],
+    "description": "A focused, hands-on DFT & Quantum Chemistry for Bioinformatics training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Quantum chemistry basics",
+        [
+          "Schrödinger equation and approximations",
+          "Basis sets and functionals",
+          "Setting up DFT calculations"
+        ]
+      ],
+      [
+        "Week 2",
+        "Applied DFT",
+        [
+          "Geometry optimisation",
+          "Energy and property calculation",
+          "Interpreting electronic structure"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in quantum chemistry basics",
+      "Gain practical skill in applied dft"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "comparative-genomics-and-phylogenetic-analysis",
+    "title": "Comparative Genomics & Phylogenetic Analysis",
+    "level": "Intermediate",
+    "track": "Core Courses",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 60,
+    "rating": 4.8,
+    "pricePKR": 10000,
+    "isNew": false,
+    "tags": [
+      "Hands-on",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Comparative Genomics & Phylogenetic Analysis training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Comparative genomics",
+        [
+          "Orthology and paralogy",
+          "Whole-genome alignment",
+          "Synteny analysis"
+        ]
+      ],
+      [
+        "Week 2",
+        "Phylogenetics",
+        [
+          "Multiple sequence alignment",
+          "Tree building (ML, Bayesian)",
+          "Visualising trees in iTOL and MEGA"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in comparative genomics",
+      "Gain practical skill in phylogenetics"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "drug-protein-docking-and-virtual-screening-autodock-vina-pyrx-swissdock",
+    "title": "Drug-Protein Docking & Virtual Screening (AutoDock Vina, PyRx, SwissDock)",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 250,
+    "rating": 4.8,
+    "pricePKR": 5000,
+    "isNew": false,
+    "tags": [
+      "Hands-on",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Drug-Protein Docking & Virtual Screening (AutoDock Vina, PyRx, SwissDock) training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Preparation",
+        [
+          "Protein structure retrieval and cleanup",
+          "Active-site detection",
+          "Ligand library preparation"
+        ]
+      ],
+      [
+        "Week 2",
+        "Docking & screening",
+        [
+          "AutoDock Vina, PyRx and SwissDock",
+          "Scoring functions and binding affinity",
+          "High-throughput virtual screening"
+        ]
+      ],
+      [
+        "Week 2",
+        "Interpretation",
+        [
+          "Pose and interaction analysis",
+          "Visualising complexes",
+          "Shortlisting candidate hits"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in preparation",
+      "Gain practical skill in docking & screening",
+      "Gain practical skill in interpretation"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "structural-bioinformatics",
+    "title": "Structural Bioinformatics",
+    "level": "Intermediate",
+    "track": "Core Courses",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 120,
+    "rating": 4.7,
+    "pricePKR": 5000,
+    "isNew": false,
+    "tags": [
+      "Hands-on",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Structural Bioinformatics training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Protein structure",
+        [
+          "Levels of protein structure",
+          "PDB files and visualisation",
+          "Secondary-structure assignment"
+        ]
+      ],
+      [
+        "Week 2",
+        "Modelling & validation",
+        [
+          "Homology modelling (SWISS-MODEL, MODELLER)",
+          "AlphaFold predictions",
+          "Model validation (Ramachandran, QMEAN)"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in protein structure",
+      "Gain practical skill in modelling & validation"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "proteomics-data-analysis",
+    "title": "Proteomics Data Analysis",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 4,
+    "durationLabel": "4 weeks",
+    "students": 220,
+    "rating": 4.8,
+    "pricePKR": 10000,
+    "isNew": false,
+    "tags": [
+      "Hands-on",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Proteomics Data Analysis training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Proteomics basics",
+        [
+          "Mass spectrometry workflows",
+          "Spectra and peptide identification",
+          "FASTA databases and search engines"
+        ]
+      ],
+      [
+        "Week 2",
+        "Quantification",
+        [
+          "Label-free and labelled quantification",
+          "Normalisation and missing values",
+          "MaxQuant and Perseus"
+        ]
+      ],
+      [
+        "Week 3",
+        "Interpretation",
+        [
+          "Differential protein abundance",
+          "Enrichment and pathway analysis",
+          "Reporting proteomics results"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in proteomics basics",
+      "Gain practical skill in quantification",
+      "Gain practical skill in interpretation"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "metagenomics",
+    "title": "Metagenomics",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 3,
+    "durationLabel": "3 weeks",
+    "students": 180,
+    "rating": 4.7,
+    "pricePKR": 10000,
+    "isNew": false,
+    "tags": [
+      "Hands-on",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Metagenomics training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Study design & QC",
+        [
+          "Amplicon vs shotgun metagenomics",
+          "Read quality control",
+          "Host read removal"
+        ]
+      ],
+      [
+        "Week 2",
+        "Taxonomic profiling",
+        [
+          "16S analysis with QIIME2",
+          "Kraken2 and MetaPhlAn",
+          "Diversity metrics (alpha, beta)"
+        ]
+      ],
+      [
+        "Week 3",
+        "Functional profiling",
+        [
+          "Gene prediction from metagenomes",
+          "Pathway reconstruction (HUMAnN)",
+          "Visualising community function"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in study design & qc",
+      "Gain practical skill in taxonomic profiling",
+      "Gain practical skill in functional profiling"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "epigenomics-and-dna-methylation-analysis",
+    "title": "Epigenomics & DNA Methylation Analysis",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 3,
+    "durationLabel": "3 weeks",
+    "students": 80,
+    "rating": 4.7,
+    "pricePKR": 10000,
+    "isNew": false,
+    "tags": [
+      "Hands-on",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Epigenomics & DNA Methylation Analysis training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Epigenetics foundations",
+        [
+          "DNA methylation and chromatin",
+          "Bisulfite sequencing principles",
+          "Array vs sequencing data"
+        ]
+      ],
+      [
+        "Week 2",
+        "Methylation analysis",
+        [
+          "Processing bisulfite reads (Bismark)",
+          "Differentially methylated regions",
+          "Annotation and visualisation"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in epigenetics foundations",
+      "Gain practical skill in methylation analysis"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "machine-learning-for-bioinformatics",
+    "title": "Machine Learning for Bioinformatics",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 4,
+    "durationLabel": "4 weeks",
+    "students": 200,
+    "rating": 4.8,
+    "pricePKR": 12000,
+    "isNew": false,
+    "tags": [
+      "Hands-on",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Machine Learning for Bioinformatics training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Foundations",
+        [
+          "Supervised vs unsupervised learning",
+          "Feature engineering for omics data",
+          "Train/test splits and leakage"
+        ]
+      ],
+      [
+        "Week 2",
+        "Core algorithms",
+        [
+          "Regression and classification",
+          "Random forests and SVMs",
+          "Clustering and dimensionality reduction (PCA, t-SNE)"
+        ]
+      ],
+      [
+        "Week 3",
+        "Model building",
+        [
+          "scikit-learn pipelines",
+          "Cross-validation and hyper-parameter tuning",
+          "ROC, precision and recall"
+        ]
+      ],
+      [
+        "Week 4",
+        "Capstone",
+        [
+          "End-to-end ML project on a real dataset",
+          "Model interpretation",
+          "Reproducible reporting"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in foundations",
+      "Gain practical skill in core algorithms",
+      "Gain practical skill in model building",
+      "Gain practical skill in capstone"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "systems-biology-and-pathway-modeling",
+    "title": "Systems Biology & Pathway Modeling",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 180,
+    "rating": 4.7,
+    "pricePKR": 5000,
+    "isNew": false,
+    "tags": [
+      "Hands-on",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Systems Biology & Pathway Modeling training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Networks & pathways",
+        [
+          "Biological network types",
+          "Pathway databases (KEGG, Reactome)",
+          "Building interaction networks (STRING)"
+        ]
+      ],
+      [
+        "Week 2",
+        "Modelling",
+        [
+          "Compound–target–disease networks",
+          "Enrichment and hub analysis",
+          "Visualisation in Cytoscape"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in networks & pathways",
+      "Gain practical skill in modelling"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "cheminformatics-and-molecular-descriptor-analysis",
+    "title": "Cheminformatics & Molecular Descriptor Analysis",
+    "level": "Intermediate",
+    "track": "Core Courses",
+    "weeks": 3,
+    "durationLabel": "3 weeks",
+    "students": 140,
+    "rating": 4.6,
+    "pricePKR": 5000,
+    "isNew": false,
+    "tags": [
+      "Hands-on",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Cheminformatics & Molecular Descriptor Analysis training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Molecular representation",
+        [
+          "SMILES and molecular formats",
+          "Molecular descriptors and fingerprints",
+          "RDKit basics"
+        ]
+      ],
+      [
+        "Week 2",
+        "Analysis",
+        [
+          "Similarity and clustering",
+          "QSAR concepts",
+          "Property and ADMET prediction"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in molecular representation",
+      "Gain practical skill in analysis"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "molecular-docking-and-dynamics-integration",
+    "title": "Molecular Docking & Dynamics Integration",
+    "level": "Advanced",
+    "track": "Core Courses",
+    "weeks": 12,
+    "durationLabel": "12 weeks",
+    "students": 200,
+    "rating": 4.9,
+    "pricePKR": 197000,
+    "isNew": false,
+    "tags": [
+      "Hands-on",
+      "Certification"
+    ],
+    "description": "A focused, hands-on Molecular Docking & Dynamics Integration training built from real research workflows, with guided practice, projects and a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Preparation",
+        [
+          "Protein structure retrieval and cleanup",
+          "Active-site detection",
+          "Ligand library preparation"
+        ]
+      ],
+      [
+        "Week 2",
+        "Docking & screening",
+        [
+          "AutoDock Vina, PyRx and SwissDock",
+          "Scoring functions and binding affinity",
+          "High-throughput virtual screening"
+        ]
+      ],
+      [
+        "Week 3",
+        "Interpretation",
+        [
+          "Pose and interaction analysis",
+          "Visualising complexes",
+          "Shortlisting candidate hits"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in preparation",
+      "Gain practical skill in docking & screening",
+      "Gain practical skill in interpretation"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "basic-bioinformatics",
+    "title": "Basic Bioinformatics",
+    "level": "Beginner",
+    "track": "Short Modules",
+    "weeks": 8,
+    "durationLabel": "8 weeks",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 15000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Intro concepts, databases, sequence analysis basics — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Foundations",
+        [
+          "Core concepts and terminology",
+          "Essential databases and tools",
+          "Setting up the working environment"
+        ]
+      ],
+      [
+        "Week 2",
+        "Hands-on workflow",
+        [
+          "Step-by-step analysis walkthrough",
+          "Interpreting and validating results",
+          "Common pitfalls and best practice"
+        ]
+      ],
+      [
+        "Week 3",
+        "Project & reporting",
+        [
+          "Applying the workflow to a real dataset",
+          "Producing publication-ready outputs",
+          "Documenting and sharing results"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in foundations",
+      "Gain practical skill in hands-on workflow",
+      "Gain practical skill in project & reporting"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "cv-and-resume-writing",
+    "title": "CV & Resume Writing",
+    "level": "Beginner",
+    "track": "Short Modules",
+    "weeks": 1,
+    "durationLabel": "1 week",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 5000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Academic & research CVs — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Module",
+        "Foundations",
+        [
+          "Core concepts and terminology",
+          "Essential databases and tools",
+          "Setting up the working environment"
+        ]
+      ],
+      [
+        "Module",
+        "Hands-on workflow",
+        [
+          "Step-by-step analysis walkthrough",
+          "Interpreting and validating results",
+          "Common pitfalls and best practice"
+        ]
+      ],
+      [
+        "Module",
+        "Project & reporting",
+        [
+          "Applying the workflow to a real dataset",
+          "Producing publication-ready outputs",
+          "Documenting and sharing results"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in foundations",
+      "Gain practical skill in hands-on workflow",
+      "Gain practical skill in project & reporting"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "endnote",
+    "title": "EndNote",
+    "level": "Beginner",
+    "track": "Short Modules",
+    "weeks": 1,
+    "durationLabel": "1 week",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 2000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Reference management & citation formatting — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Module",
+        "Foundations",
+        [
+          "Core concepts and terminology",
+          "Essential databases and tools",
+          "Setting up the working environment"
+        ]
+      ],
+      [
+        "Module",
+        "Hands-on workflow",
+        [
+          "Step-by-step analysis walkthrough",
+          "Interpreting and validating results",
+          "Common pitfalls and best practice"
+        ]
+      ],
+      [
+        "Module",
+        "Project & reporting",
+        [
+          "Applying the workflow to a real dataset",
+          "Producing publication-ready outputs",
+          "Documenting and sharing results"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in foundations",
+      "Gain practical skill in hands-on workflow",
+      "Gain practical skill in project & reporting"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "mendeley",
+    "title": "Mendeley",
+    "level": "Beginner",
+    "track": "Short Modules",
+    "weeks": 1,
+    "durationLabel": "1 week",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 2000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Reference manager, collaborative research — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Module",
+        "Foundations",
+        [
+          "Core concepts and terminology",
+          "Essential databases and tools",
+          "Setting up the working environment"
+        ]
+      ],
+      [
+        "Module",
+        "Hands-on workflow",
+        [
+          "Step-by-step analysis walkthrough",
+          "Interpreting and validating results",
+          "Common pitfalls and best practice"
+        ]
+      ],
+      [
+        "Module",
+        "Project & reporting",
+        [
+          "Applying the workflow to a real dataset",
+          "Producing publication-ready outputs",
+          "Documenting and sharing results"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in foundations",
+      "Gain practical skill in hands-on workflow",
+      "Gain practical skill in project & reporting"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "primer-designing-module",
+    "title": "Primer Designing (Module)",
+    "level": "Intermediate",
+    "track": "Short Modules",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 2000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "PCR primer design, tools, validation — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Primer design",
+        [
+          "PCR principles and primer rules",
+          "Tm, GC content and specificity",
+          "Primer-BLAST and Primer3"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in primer design"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "sequence-submission",
+    "title": "Sequence Submission",
+    "level": "Intermediate",
+    "track": "Short Modules",
+    "weeks": 1,
+    "durationLabel": "1 week",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 3000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Submission to NCBI, ENA or GenBank — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Module",
+        "Foundations",
+        [
+          "Core concepts and terminology",
+          "Essential databases and tools",
+          "Setting up the working environment"
+        ]
+      ],
+      [
+        "Module",
+        "Hands-on workflow",
+        [
+          "Step-by-step analysis walkthrough",
+          "Interpreting and validating results",
+          "Common pitfalls and best practice"
+        ]
+      ],
+      [
+        "Module",
+        "Project & reporting",
+        [
+          "Applying the workflow to a real dataset",
+          "Producing publication-ready outputs",
+          "Documenting and sharing results"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in foundations",
+      "Gain practical skill in hands-on workflow",
+      "Gain practical skill in project & reporting"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "whole-genome-sequence-submission",
+    "title": "Whole Genome Sequence Submission",
+    "level": "Intermediate",
+    "track": "Short Modules",
+    "weeks": 1,
+    "durationLabel": "1 week",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 10000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Submitting complete genomes — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Module",
+        "Reads & QC",
+        [
+          "Sequencing data formats",
+          "Quality control and trimming",
+          "Read alignment (BWA, Bowtie2)"
+        ]
+      ],
+      [
+        "Module",
+        "Variant analysis",
+        [
+          "Variant calling (GATK, bcftools)",
+          "Filtering and annotation",
+          "Interpreting SNPs and indels"
+        ]
+      ],
+      [
+        "Module",
+        "Reporting",
+        [
+          "Working with VCF files",
+          "Visualising variants (IGV)",
+          "Summarising findings"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in reads & qc",
+      "Gain practical skill in variant analysis",
+      "Gain practical skill in reporting"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "ngs-data-analysis-module",
+    "title": "NGS Data Analysis (Module)",
+    "level": "Intermediate",
+    "track": "Short Modules",
+    "weeks": 4,
+    "durationLabel": "4 weeks",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 7000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "RNA-seq, variant calling, QC — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Reads & QC",
+        [
+          "Sequencing data formats",
+          "Quality control and trimming",
+          "Read alignment (BWA, Bowtie2)"
+        ]
+      ],
+      [
+        "Week 2",
+        "Variant analysis",
+        [
+          "Variant calling (GATK, bcftools)",
+          "Filtering and annotation",
+          "Interpreting SNPs and indels"
+        ]
+      ],
+      [
+        "Week 3",
+        "Reporting",
+        [
+          "Working with VCF files",
+          "Visualising variants (IGV)",
+          "Summarising findings"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in reads & qc",
+      "Gain practical skill in variant analysis",
+      "Gain practical skill in reporting"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "wgs-data-analysis-module",
+    "title": "WGS Data Analysis (Module)",
+    "level": "Intermediate",
+    "track": "Short Modules",
+    "weeks": 4,
+    "durationLabel": "4 weeks",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 7000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Whole genome analysis, annotation — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Reads & QC",
+        [
+          "Sequencing data formats",
+          "Quality control and trimming",
+          "Read alignment (BWA, Bowtie2)"
+        ]
+      ],
+      [
+        "Week 2",
+        "Variant analysis",
+        [
+          "Variant calling (GATK, bcftools)",
+          "Filtering and annotation",
+          "Interpreting SNPs and indels"
+        ]
+      ],
+      [
+        "Week 3",
+        "Reporting",
+        [
+          "Working with VCF files",
+          "Visualising variants (IGV)",
+          "Summarising findings"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in reads & qc",
+      "Gain practical skill in variant analysis",
+      "Gain practical skill in reporting"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "mutational-analysis-module",
+    "title": "Mutational Analysis (Module)",
+    "level": "Intermediate",
+    "track": "Short Modules",
+    "weeks": 4,
+    "durationLabel": "4 weeks",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 3000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "SNPs, indels, variant interpretation — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Reads & QC",
+        [
+          "Sequencing data formats",
+          "Quality control and trimming",
+          "Read alignment (BWA, Bowtie2)"
+        ]
+      ],
+      [
+        "Week 2",
+        "Variant analysis",
+        [
+          "Variant calling (GATK, bcftools)",
+          "Filtering and annotation",
+          "Interpreting SNPs and indels"
+        ]
+      ],
+      [
+        "Week 3",
+        "Reporting",
+        [
+          "Working with VCF files",
+          "Visualising variants (IGV)",
+          "Summarising findings"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in reads & qc",
+      "Gain practical skill in variant analysis",
+      "Gain practical skill in reporting"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "mirna-and-lncrna-prediction-and-analysis",
+    "title": "miRNA & lncRNA Prediction & Analysis",
+    "level": "Intermediate",
+    "track": "Short Modules",
+    "weeks": 4,
+    "durationLabel": "4 weeks",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 3000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Functional prediction, target analysis — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Foundations",
+        [
+          "Core concepts and terminology",
+          "Essential databases and tools",
+          "Setting up the working environment"
+        ]
+      ],
+      [
+        "Week 2",
+        "Hands-on workflow",
+        [
+          "Step-by-step analysis walkthrough",
+          "Interpreting and validating results",
+          "Common pitfalls and best practice"
+        ]
+      ],
+      [
+        "Week 3",
+        "Project & reporting",
+        [
+          "Applying the workflow to a real dataset",
+          "Producing publication-ready outputs",
+          "Documenting and sharing results"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in foundations",
+      "Gain practical skill in hands-on workflow",
+      "Gain practical skill in project & reporting"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "comparative-genomics-and-phylogenetics-module",
+    "title": "Comparative Genomics & Phylogenetics (Module)",
+    "level": "Intermediate",
+    "track": "Short Modules",
+    "weeks": 4,
+    "durationLabel": "4 weeks",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 5000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Trees, gene conservation, evolution — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Comparative genomics",
+        [
+          "Orthology and paralogy",
+          "Whole-genome alignment",
+          "Synteny analysis"
+        ]
+      ],
+      [
+        "Week 2",
+        "Phylogenetics",
+        [
+          "Multiple sequence alignment",
+          "Tree building (ML, Bayesian)",
+          "Visualising trees in iTOL and MEGA"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in comparative genomics",
+      "Gain practical skill in phylogenetics"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "molecular-pipeline-module",
+    "title": "Molecular Pipeline (Module)",
+    "level": "Advanced",
+    "track": "Short Modules",
+    "weeks": 4,
+    "durationLabel": "4 weeks",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 5000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Custom pipelines for research projects — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Workflow engineering",
+        [
+          "Reproducible pipelines",
+          "Bash, Snakemake and Nextflow",
+          "Managing environments with Conda"
+        ]
+      ],
+      [
+        "Week 2",
+        "Automation",
+        [
+          "Chaining bioinformatics tools",
+          "Parameterising and testing pipelines",
+          "Scaling and documentation"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in workflow engineering",
+      "Gain practical skill in automation"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "md-simulation-module",
+    "title": "MD Simulation (Module)",
+    "level": "Advanced",
+    "track": "Short Modules",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 20000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "MD simulation, analysis & visualization — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "System preparation",
+        [
+          "Protein and ligand topology",
+          "Force fields (AMBER, CHARMM)",
+          "Solvation and ion placement"
+        ]
+      ],
+      [
+        "Week 2",
+        "Running simulations",
+        [
+          "Energy minimisation",
+          "Equilibration (NVT, NPT)",
+          "Production MD runs"
+        ]
+      ],
+      [
+        "Week 2",
+        "Trajectory analysis",
+        [
+          "RMSD, RMSF and radius of gyration",
+          "Hydrogen bonds and interactions",
+          "Visualisation in VMD / PyMOL"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in system preparation",
+      "Gain practical skill in running simulations",
+      "Gain practical skill in trajectory analysis"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "protein-structure-prediction",
+    "title": "Protein Structure Prediction",
+    "level": "Advanced",
+    "track": "Short Modules",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 3000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Homology modeling, validation, visualization — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Protein structure",
+        [
+          "Levels of protein structure",
+          "PDB files and visualisation",
+          "Secondary-structure assignment"
+        ]
+      ],
+      [
+        "Week 2",
+        "Modelling & validation",
+        [
+          "Homology modelling (SWISS-MODEL, MODELLER)",
+          "AlphaFold predictions",
+          "Model validation (Ramachandran, QMEAN)"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in protein structure",
+      "Gain practical skill in modelling & validation"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "in-silico-crispr-cas-design-module",
+    "title": "In Silico CRISPR-Cas Design (Module)",
+    "level": "Advanced",
+    "track": "Short Modules",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 3000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Guide RNA design, off-target prediction — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "CRISPR foundations",
+        [
+          "Cas systems and PAM requirements",
+          "Guide RNA design principles",
+          "Target site selection"
+        ]
+      ],
+      [
+        "Week 2",
+        "In-silico design",
+        [
+          "Designing gRNAs with CRISPOR / CHOPCHOP",
+          "Off-target prediction and scoring",
+          "Validation strategies"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in crispr foundations",
+      "Gain practical skill in in-silico design"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "in-silico-antibodies-design-and-humanization-module",
+    "title": "In Silico Antibodies Design & Humanization (Module)",
+    "level": "Advanced",
+    "track": "Short Modules",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 3000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Antibody modeling, humanization — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Antibody structure",
+        [
+          "Variable and constant domains",
+          "CDR loops and numbering schemes",
+          "Retrieving antibody structures"
+        ]
+      ],
+      [
+        "Week 2",
+        "Modelling & engineering",
+        [
+          "Homology modelling of antibodies",
+          "Antigen–antibody docking",
+          "Affinity maturation in silico"
+        ]
+      ],
+      [
+        "Week 2",
+        "Humanization",
+        [
+          "CDR grafting",
+          "Framework selection and back-mutations",
+          "Immunogenicity assessment"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in antibody structure",
+      "Gain practical skill in modelling & engineering",
+      "Gain practical skill in humanization"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "secondary-metabolites-prediction",
+    "title": "Secondary Metabolites Prediction",
+    "level": "Advanced",
+    "track": "Short Modules",
+    "weeks": 1,
+    "durationLabel": "1 week",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 3000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Biosynthetic gene clusters — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Module",
+        "Biosynthesis",
+        [
+          "Secondary metabolite classes",
+          "Biosynthetic gene clusters",
+          "antiSMASH analysis"
+        ]
+      ],
+      [
+        "Module",
+        "Drug potential",
+        [
+          "Structure retrieval and modelling",
+          "Drug-likeness of metabolites",
+          "Docking against targets"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in biosynthesis",
+      "Gain practical skill in drug potential"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "density-functional-theory-dft",
+    "title": "Density Functional Theory (DFT)",
+    "level": "Advanced",
+    "track": "Short Modules",
+    "weeks": 4,
+    "durationLabel": "4 weeks",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 5000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Quantum mechanics, DFT principles — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Quantum chemistry basics",
+        [
+          "Schrödinger equation and approximations",
+          "Basis sets and functionals",
+          "Setting up DFT calculations"
+        ]
+      ],
+      [
+        "Week 2",
+        "Applied DFT",
+        [
+          "Geometry optimisation",
+          "Energy and property calculation",
+          "Interpreting electronic structure"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in quantum chemistry basics",
+      "Gain practical skill in applied dft"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "network-pharmacology",
+    "title": "Network Pharmacology",
+    "level": "Advanced",
+    "track": "Short Modules",
+    "weeks": 6,
+    "durationLabel": "6 weeks",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 5000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Drug-target networks, pathway enrichment — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Networks & pathways",
+        [
+          "Biological network types",
+          "Pathway databases (KEGG, Reactome)",
+          "Building interaction networks (STRING)"
+        ]
+      ],
+      [
+        "Week 2",
+        "Modelling",
+        [
+          "Compound–target–disease networks",
+          "Enrichment and hub analysis",
+          "Visualisation in Cytoscape"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in networks & pathways",
+      "Gain practical skill in modelling"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "pan-genome-analysis-online-code",
+    "title": "PAN Genome Analysis (Online, Code)",
+    "level": "Advanced",
+    "track": "Short Modules",
+    "weeks": 2,
+    "durationLabel": "2 weeks",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 5000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Pan-genome pipelines — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Reads & QC",
+        [
+          "Sequencing data formats",
+          "Quality control and trimming",
+          "Read alignment (BWA, Bowtie2)"
+        ]
+      ],
+      [
+        "Week 2",
+        "Variant analysis",
+        [
+          "Variant calling (GATK, bcftools)",
+          "Filtering and annotation",
+          "Interpreting SNPs and indels"
+        ]
+      ],
+      [
+        "Week 2",
+        "Reporting",
+        [
+          "Working with VCF files",
+          "Visualising variants (IGV)",
+          "Summarising findings"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in reads & qc",
+      "Gain practical skill in variant analysis",
+      "Gain practical skill in reporting"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  },
+  {
+    "slug": "rna-seq-module",
+    "title": "RNA-Seq (Module)",
+    "level": "Advanced",
+    "track": "Short Modules",
+    "weeks": 4,
+    "durationLabel": "4 weeks",
+    "students": 0,
+    "rating": 0,
+    "pricePKR": 10000,
+    "isNew": true,
+    "tags": [
+      "Certification"
+    ],
+    "description": "Transcriptome, differential expression — a short, practical module with a certificate on completion.",
+    "syllabus": [
+      [
+        "Week 1",
+        "Experimental design & QC",
+        [
+          "Replicates and batch effects",
+          "FastQC and MultiQC reports",
+          "Adapter trimming with fastp"
+        ]
+      ],
+      [
+        "Week 2",
+        "Alignment & quantification",
+        [
+          "HISAT2 and STAR alignment",
+          "Salmon transcript quantification",
+          "Building count matrices with featureCounts"
+        ]
+      ],
+      [
+        "Week 3",
+        "Differential expression",
+        [
+          "DESeq2 and edgeR in R",
+          "Normalisation and dispersion estimation",
+          "Volcano and MA plots"
+        ]
+      ],
+      [
+        "Week 4",
+        "Functional interpretation",
+        [
+          "GO and KEGG enrichment",
+          "Gene-set enrichment analysis (GSEA)",
+          "Heatmaps and clustering"
+        ]
+      ]
+    ],
+    "outcomes": [
+      "Gain practical skill in experimental design & qc",
+      "Gain practical skill in alignment & quantification",
+      "Gain practical skill in differential expression",
+      "Gain practical skill in functional interpretation"
+    ],
+    "prerequisites": [
+      "Interest in computational biology",
+      "Basic computer literacy"
+    ],
+    "instructor": {
+      "name": "BioNexam Expert Team",
+      "role": "Bioinformatics Faculty",
+      "bio": "A team of researchers and mentors delivering hands-on, project-based training drawn from real research workflows."
+    }
+  }
+]

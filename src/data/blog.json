@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "what-is-genome-annotation",
+    "title": "What is genome annotation, really?",
+    "category": "Genomics",
+    "author": "BioNexam Team",
+    "readTime": "3 min read",
+    "image": "/images/blog-genome.webp",
+    "excerpt": "Assembling a genome gives you the letters. Annotation tells you what they mean.",
+    "body": [
+      "Sequencing a genome gives you a very long string of A, C, G and T. On its own that string is almost meaningless — it is a book with no chapters, no punctuation and no table of contents. Genome annotation is the process of adding that structure back in: finding where the genes are, what they do, and how the pieces relate to each other.",
+      "Annotation has two layers. Structural annotation locates the features — genes, exons, introns, promoters and non-coding RNAs — using gene-prediction tools like Prodigal for bacteria or AUGUSTUS for eukaryotes. Functional annotation then asks what each feature is for, by comparing predicted proteins against databases with BLAST and InterProScan and mapping them onto pathways with KEGG.",
+      "The output is usually a GFF3 file describing every feature and its coordinates, alongside a VCF file if you are also calling variants. Those two formats are the lingua franca of genomics, and being comfortable reading them is half the battle.",
+      "The practical reason annotation matters: a well-annotated genome turns a raw assembly into something you can actually ask questions of — which genes are present, which are missing, and how your organism compares to its relatives. That is where discovery begins."
+    ]
+  },
+  {
+    "slug": "gromacs-vs-amber",
+    "title": "Choosing between GROMACS and AMBER",
+    "category": "Tutorials",
+    "author": "BioNexam Team",
+    "readTime": "3 min read",
+    "image": "/images/blog-md.webp",
+    "excerpt": "Two giants of molecular dynamics. Here's how to pick the right one for your project.",
+    "body": [
+      "If you are starting a molecular dynamics project, you will quickly meet two names: GROMACS and AMBER. Both simulate how biomolecules move over time, both are trusted by researchers worldwide, and both will get you a solid trajectory. The differences are in the details.",
+      "GROMACS is free, open-source and famously fast, especially on GPUs. Its tooling for analysis — RMSD, RMSF, hydrogen bonds, radius of gyration — is built in and well documented. It is forgiving for newcomers and has an enormous community, which means most problems you hit have already been answered somewhere.",
+      "AMBER is split into the free AmberTools and the licensed main engine. Its force fields are widely regarded as excellent for proteins and nucleic acids, and many drug-discovery workflows standardise on it. If your lab or collaborators already use AMBER force fields, matching them avoids a lot of friction.",
+      "A reasonable rule of thumb: if you want speed, zero cost and a gentle learning curve, start with GROMACS. If your science depends on specific AMBER force fields or you are joining an AMBER-based group, use AMBER. The physics is comparable — choose the ecosystem that fits your project."
+    ]
+  },
+  {
+    "slug": "first-docking-run-autodock-vina",
+    "title": "Your first molecular docking run with AutoDock Vina",
+    "category": "Drug Discovery",
+    "author": "BioNexam Team",
+    "readTime": "4 min read",
+    "image": "/images/blog-docking.webp",
+    "excerpt": "A plain-language walkthrough of the steps from a PDB file to a docked pose.",
+    "body": [
+      "Molecular docking predicts how a small molecule — a potential drug — fits into a protein's binding site, and roughly how tightly it binds. AutoDock Vina is the most common free tool for the job, and your first run is simpler than it looks.",
+      "Start with two things: a protein structure (download it from the PDB) and a ligand (grab it from PubChem or draw it). Both need preparation. For the protein, remove water molecules, add hydrogens and assign charges — tools like AutoDockTools or open-source scripts handle this. The ligand needs the same treatment and conversion to the PDBQT format Vina expects.",
+      "Next you define the search box: a 3D region around the binding site where Vina will try to fit the ligand. Getting this box right is the single most important step. Too big and the search wanders; too small and you miss the pose. If you know the active site, centre the box there.",
+      "Run Vina, and it returns a set of poses ranked by predicted binding affinity in kcal/mol — more negative is stronger. Open the top pose in PyMOL or Discovery Studio, look at the interactions, and sanity-check them against what is known about the target. One docking run is a hypothesis, not a conclusion — but it is a fast, powerful way to generate one."
+    ]
+  },
+  {
+    "slug": "how-to-submit-a-sequence-to-ncbi",
+    "title": "How to submit a sequence to NCBI",
+    "category": "Tutorials",
+    "author": "BioNexam Team",
+    "readTime": "3 min read",
+    "image": "/images/blog-ncbi.webp",
+    "excerpt": "Publishing often requires a public accession number. Here's the path to getting one.",
+    "body": [
+      "Many journals now require that the sequences behind a paper be publicly deposited before they will publish it. For most researchers that means submitting to NCBI and receiving an accession number — a permanent public identifier for your data.",
+      "For a single gene or a 16S rRNA sequence, the tool is BankIt or the newer Submission Portal. You will provide the sequence itself, the source organism, and basic metadata: where the sample came from, the collection details, and the features you want annotated. Accuracy here matters because the record becomes part of the permanent public archive.",
+      "For whole genomes the route is different — you use the dedicated genome submission pipeline, which checks assembly quality and contamination before accepting the data. Raw reads, meanwhile, go to the Sequence Read Archive (SRA) rather than GenBank.",
+      "The two things that trip people up are metadata completeness and formatting. Incomplete source information bounces submissions back, and malformed FASTA headers cause errors. Prepare these carefully and the review is usually smooth. Once accepted, you get your accession number — ready to cite in your manuscript."
+    ]
+  },
+  {
+    "slug": "where-machine-learning-fits-in-bioinformatics",
+    "title": "Where machine learning fits in bioinformatics",
+    "category": "AI in Biology",
+    "author": "BioNexam Team",
+    "readTime": "4 min read",
+    "image": "/images/blog-ml.webp",
+    "excerpt": "Not every problem needs a neural network. Knowing which ones do is the real skill.",
+    "body": [
+      "Machine learning is everywhere in biology right now, and it is easy to assume you need a deep neural network for every task. You don't. The real skill is matching the method to the problem — and often the simpler method wins.",
+      "Machine learning shines when you have lots of labelled examples and want to predict or classify: identifying which patients respond to a treatment, predicting protein function from sequence, or flagging likely pathogenic variants. These are pattern-recognition problems, exactly what ML is built for.",
+      "But it has limits. Models learn from the data you give them, so biased or small datasets produce biased or unreliable predictions. 'Data leakage' — accidentally letting information from your test set influence training — is the most common way bioinformatics ML results turn out too good to be true. Rigorous cross-validation is not optional.",
+      "A sensible progression: start with interpretable models like logistic regression or random forests, which tell you which features mattered. Reach for deep learning — including CNNs for sequences and images — only when you have the data volume to justify it. In biology, a model you can explain to a reviewer is often worth more than one that scores half a percent higher."
+    ]
+  },
+  {
+    "slug": "writing-a-strong-bioinformatics-cv",
+    "title": "Writing a strong bioinformatics CV",
+    "category": "Careers",
+    "author": "BioNexam Team",
+    "readTime": "3 min read",
+    "image": "/images/blog-cv.webp",
+    "excerpt": "Bioinformatics sits between biology and computing. Your CV should prove you belong in both.",
+    "body": [
+      "Bioinformatics roles are competitive, and the candidates who stand out are the ones whose CVs make their dual fluency obvious — comfortable with biology and with code. A generic academic CV rarely does that. Here is how to sharpen yours.",
+      "Lead with skills, concretely. Instead of 'proficient in bioinformatics', name the tools and languages: Python, R, BLAST, GROMACS, Linux, Git. Reviewers scan for these, and specificity signals real experience over buzzwords.",
+      "Show projects, not just courses. A short, outcome-focused description of a real analysis you ran — 'assembled and annotated a bacterial genome, identified 12 antibiotic-resistance genes' — tells an employer far more than a list of class titles. If your code is on GitHub, link it.",
+      "Tailor ruthlessly and keep it tight. Two pages, clean formatting, no dense paragraphs. Match the vocabulary of the specific job posting, put the most relevant experience first, and cut anything that doesn't support the role you want. A focused CV that proves you can do the work beats an exhaustive one every time."
+    ]
+  }
+]

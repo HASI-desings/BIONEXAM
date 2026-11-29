@@ -1,0 +1,19 @@
+{
+  "datasets": [
+    { "name": "NCBI GenBank", "category": "Sequences", "purpose": "Annotated nucleotide sequence database", "url": "https://www.ncbi.nlm.nih.gov/genbank/" },
+    { "name": "SRA", "category": "Raw Reads", "purpose": "Sequence Read Archive of raw sequencing data", "url": "https://www.ncbi.nlm.nih.gov/sra" },
+    { "name": "GEO", "category": "Expression", "purpose": "Gene Expression Omnibus functional genomics data", "url": "https://www.ncbi.nlm.nih.gov/geo/" },
+    { "name": "ENA", "category": "Sequences", "purpose": "European Nucleotide Archive", "url": "https://www.ebi.ac.uk/ena/browser/home" },
+    { "name": "TCGA", "category": "Cancer Genomics", "purpose": "The Cancer Genome Atlas multi-omics data", "url": "https://portal.gdc.cancer.gov/" },
+    { "name": "1000 Genomes", "category": "Variation", "purpose": "Human genetic variation reference", "url": "https://www.internationalgenome.org/" },
+    { "name": "PDB", "category": "Structures", "purpose": "3D macromolecular structures", "url": "https://www.rcsb.org/" },
+    { "name": "UniProt", "category": "Proteins", "purpose": "Protein sequence and annotation", "url": "https://www.uniprot.org/" },
+    { "name": "ChEMBL", "category": "Bioactivity", "purpose": "Bioactive molecules with drug-like properties", "url": "https://www.ebi.ac.uk/chembl/" },
+    { "name": "PubChem", "category": "Chemistry", "purpose": "Chemical molecules and their activities", "url": "https://pubchem.ncbi.nlm.nih.gov/" },
+    { "name": "ZINC", "category": "Compound Libraries", "purpose": "Commercially available compounds for screening", "url": "https://zinc.docking.org/" },
+    { "name": "DrugBank", "category": "Drugs", "purpose": "Drug and drug-target information", "url": "https://go.drugbank.com/" },
+    { "name": "KEGG", "category": "Pathways", "purpose": "Pathway and genome reference data", "url": "https://www.genome.jp/kegg/" },
+    { "name": "Reactome", "category": "Pathways", "purpose": "Curated biological pathways", "url": "https://reactome.org/" },
+    { "name": "MG-RAST", "category": "Metagenomics", "purpose": "Metagenome analysis and data repository", "url": "https://www.mg-rast.org/" }
+  ]
+}
