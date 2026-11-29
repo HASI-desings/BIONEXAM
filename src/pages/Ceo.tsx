@@ -3,6 +3,7 @@ import { Seo, Eyebrow, Button } from '../components/ui';
 import { StatRow } from '../components/sections';
 import { ScrubStatement } from '../components/sections';
 import { useRise, gsap, prefersReducedMotion } from '../lib/motion';
+import ceoPhoto from '../assets/ceo.webp';
 
 const TIMELINE = [
   ['2018–23', 'Academic Foundation', 'Biotechnology and molecular biology'],
@@ -63,11 +64,10 @@ export default function Ceo() {
           <div className="ceo-portrait ceo-portrait--photo">
             <img
               className="ceo-portrait__img"
-              src="/images/ceo.webp"
+              src={ceoPhoto}
               alt="Mr. Muhammad Waseem, Chief Executive Officer of BioNexam"
               width={900}
               height={1020}
-              loading="lazy"
             />
             <div className="ceo-portrait__name">
               <strong>Mr. Muhammad Waseem</strong>
