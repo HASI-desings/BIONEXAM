@@ -197,8 +197,8 @@ export default function CourseDetail() {
 
 const Check = () => (
   <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden className="ck">
-    <circle cx="8" cy="8" r="8" fill="#E7F2ED" />
-    <path d="M4.5 8l2.2 2.2L11.5 5.5" stroke="#145E5A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    <circle cx="8" cy="8" r="8" fill="#E7EEFF" />
+    <path d="M4.5 8l2.2 2.2L11.5 5.5" stroke="#1B52C9" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );
 const Dot = () => <span className="dot" aria-hidden />;

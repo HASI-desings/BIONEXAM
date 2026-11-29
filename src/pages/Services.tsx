@@ -216,7 +216,7 @@ export default function Services() {
 }
 
 const ShieldIcon = () => (
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#145E5A" strokeWidth="1.5" aria-hidden>
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B52C9" strokeWidth="1.5" aria-hidden>
     <path d="M12 3l7 2.5V11c0 5-3.5 8-7 9.5C8.5 19 5 16 5 11V5.5L12 3z" strokeLinejoin="round" />
     <path d="M9 12l2 2 4-4" strokeLinecap="round" strokeLinejoin="round" />
   </svg>

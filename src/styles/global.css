@@ -6,16 +6,22 @@
 @import '@fontsource-variable/manrope';
 
 :root {
-  /* palette */
-  --bg: #ffffff;
-  --mint: #f3fbf9;
-  --teal: #145e5a;
-  --teal-deep: #0f4b48;
-  --butter: #fbf7c4;
-  --ink: #111a19;
-  --muted: #8a9593;
-  --hair: #e3ecea;
-  --error: #b4443a;
+  /* ----------------------------------------------------------------
+     Palette — BLUE primary · RED secondary · WHITE tertiary.
+     Token names kept from the original build for stability; the values
+     below are the live theme.  --teal = primary blue, --butter = secondary
+     red, --mint = light blue section tint, --ink = neutral navy-ink.
+     ---------------------------------------------------------------- */
+  --bg: #ffffff;              /* tertiary / white */
+  --mint: #eef3ff;            /* light blue section tint */
+  --teal: #1b52c9;            /* PRIMARY — blue */
+  --teal-deep: #1440a0;       /* primary hover */
+  --butter: #e6362f;          /* SECONDARY — red */
+  --butter-deep: #c62a24;     /* secondary hover */
+  --ink: #0e1626;             /* near-black navy ink */
+  --muted: #727c8f;           /* neutral blue-gray */
+  --hair: #e4e8f2;            /* hairline */
+  --error: #c62828;
 
   /* type */
   --font: 'Manrope Variable', 'Manrope', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
@@ -229,7 +235,7 @@ ul {
 }
 .btn--primary .arrow {
   background: var(--butter);
-  color: var(--ink);
+  color: #fff;
 }
 .btn--primary:hover {
   background: var(--teal-deep);
@@ -237,11 +243,11 @@ ul {
 
 .btn--butter {
   background: var(--butter);
-  color: var(--ink);
+  color: #fff;
   padding: 0 22px;
 }
 .btn--butter:hover {
-  background: #f3eda8;
+  background: var(--butter-deep);
 }
 
 .btn--ghost {
@@ -263,7 +269,7 @@ ul {
 }
 .btn--light .arrow {
   background: var(--butter);
-  color: var(--ink);
+  color: #fff;
 }
 .btn--light:hover {
   background: rgba(255, 255, 255, 0.18);
@@ -443,7 +449,7 @@ ul {
   height: 10px;
 }
 ::-webkit-scrollbar-thumb {
-  background: #cbd8d5;
+  background: #c3cde3;
   border-radius: 8px;
   border: 3px solid #fff;
 }

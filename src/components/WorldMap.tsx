@@ -43,7 +43,7 @@ export default function WorldMap() {
 
   return (
     <svg ref={ref} className="worldmap" viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Our team spans 9 countries">
-      <g fill="#cfe0da">
+      <g fill="#9DBBF5">
         {dots.map(([lon, lat], i) => {
           const [x, y] = project(lon, lat);
           return <circle key={i} cx={x.toFixed(1)} cy={y.toFixed(1)} r="1.5" />;
@@ -54,9 +54,9 @@ export default function WorldMap() {
           const [x, y] = project(p.lon, p.lat);
           return (
             <g key={p.name} className="wm-pin" transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`}>
-              <circle r="9" fill="#145E5A" opacity="0.18" />
-              <circle r="4" fill="#145E5A" />
-              <circle r="4" fill="none" stroke="#145E5A" strokeWidth="1">
+              <circle r="9" fill="#1B52C9" opacity="0.18" />
+              <circle r="4" fill="#1B52C9" />
+              <circle r="4" fill="none" stroke="#1B52C9" strokeWidth="1">
                 <animate attributeName="r" from="4" to="12" dur="2.4s" repeatCount="indefinite" />
                 <animate attributeName="opacity" from="0.6" to="0" dur="2.4s" repeatCount="indefinite" />
               </circle>

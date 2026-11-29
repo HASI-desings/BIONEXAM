@@ -10,7 +10,7 @@ export function Logo({ light = false }: { light?: boolean }) {
     <span className="logo">
       <span className="logo__tile">
         <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden>
-          <path d="M5 4c0 5.5 12 6 12 11M17 4c0 5.5-12 6-12 11" stroke="#FBF7C4" strokeWidth="1.7" strokeLinecap="round" />
+          <path d="M5 4c0 5.5 12 6 12 11M17 4c0 5.5-12 6-12 11" stroke="#FF8A80" strokeWidth="1.7" strokeLinecap="round" />
           <path d="M6 7.5h10M6.5 11h9M7 14.5h8" stroke="#fff" strokeWidth="1.6" strokeLinecap="round" opacity="0.9" />
         </svg>
       </span>

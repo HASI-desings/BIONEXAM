@@ -26,7 +26,7 @@ export default function Login() {
             <h2 className="h2" style={{ color: '#fff', marginTop: 24 }}>
               Learn, research and innovate.
             </h2>
-            <p className="lead" style={{ color: '#cfe0da', maxWidth: 360 }}>
+            <p className="lead" style={{ color: '#C9D9FB', maxWidth: 360 }}>
               Your student dashboard — courses, certificates and project tracking — is on its way.
             </p>
           </div>

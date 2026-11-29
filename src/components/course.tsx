@@ -155,7 +155,7 @@ export function EnrollModal({ course, onClose }: { course: Course | null; onClos
           <div className="modal__success">
             <span className="tick" aria-hidden>
               <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
-                <path d="M6 13.5l4.5 4.5L20 8" stroke="#145E5A" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+                <path d="M6 13.5l4.5 4.5L20 8" stroke="#1B52C9" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </span>
             <h3 className="h3">You're on the list</h3>

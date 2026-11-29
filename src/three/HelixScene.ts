@@ -8,10 +8,10 @@ export interface HelixOptions {
 }
 
 const C = {
-  colorA: new THREE.Color('#2F6B2A'),
-  colorB: new THREE.Color('#7FAE4F'),
-  colorMid: new THREE.Color('#DDEBB0'),
-  glow: new THREE.Color('#FBF7C4'),
+  colorA: new THREE.Color('#1B52C9'),
+  colorB: new THREE.Color('#5B86E8'),
+  colorMid: new THREE.Color('#C9D9FB'),
+  glow: new THREE.Color('#FF8A80'),
 };
 
 export class HelixScene {

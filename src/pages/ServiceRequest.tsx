@@ -116,7 +116,7 @@ export default function ServiceRequest() {
             <div className="requestsuccess card">
               <span className="tick" aria-hidden>
                 <svg width="30" height="30" viewBox="0 0 26 26" fill="none">
-                  <path d="M6 13.5l4.5 4.5L20 8" stroke="#145E5A" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+                  <path d="M6 13.5l4.5 4.5L20 8" stroke="#1B52C9" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </span>
               <h2 className="h2">Request received</h2>

@@ -286,7 +286,7 @@ function ImageReveal() {
         <div className="imgreveal__frame">
           <img className="imgreveal__img" src="/images/lab-wide.webp" alt="Researchers collaborating in a modern bioinformatics laboratory" width={2000} height={1120} loading="lazy" />
           <div className="imgreveal__cap">
-            <span className="eyebrow" style={{ color: '#DDEBB0' }}>Research in motion</span>
+            <span className="eyebrow" style={{ color: '#C9D9FB' }}>Research in motion</span>
             <p>From wet-lab samples to computational insight — one connected workflow.</p>
           </div>
         </div>
